@@ -1,8 +1,8 @@
 # razvilka evaluation
 
-Scorer and notebook for the [razvilka](https://huggingface.co/datasets/artemsnegirev/razvilka) benchmark: 735 Russian items, 15 tasks, four question types.
+The [razvilka dataset](https://huggingface.co/datasets/artemsnegirev/razvilka) covers 9,368 examples across 62 tasks in Short text, Long text and Image.
 
-The [vLLM measurement scripts](measurements/) run both released FRIDA V2 models, Clef and Clef Flash on the same public short test and report per-model accuracy and H100 HTTP latency.
+Browse [results and per-item predictions](results/README.md) to compare accuracy and answered coverage by subset. The [per-model inference scripts](measurements/) document how to run each model. The notebook and the default `rz.load()` example below use Short text.
 
 * `razvilka_eval.py` — single-file scorer, standard library only (`datasets` only to load from the Hub). Accuracy overall, per type and per task; argmax ties go to the lexicographically smallest option key.
 * `run_razvilka.ipynb` [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ai-forever/FRIDA/blob/main/benchmarks/razvilka/run_razvilka.ipynb) — loads the data, runs FRIDA-Decisions, scores it next to a lexical baseline and chance, and shows an adapter template for any other model.

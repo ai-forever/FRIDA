@@ -1,8 +1,63 @@
-# Measuring razvilka short with vLLM
+# Measuring razvilka with vLLM
+
+The [results directory](../results/README.md) contains decisions by item ID, the dataset revision and commands to recompute accuracy and coverage. Download the corresponding Parquet inputs with `hf download artemsnegirev/razvilka --repo-type dataset --revision a212bcbe9b123c4469bcbb6f8efa1f685458dfb6 --local-dir razvilka-data`. Use `data/short-test.parquet`, `data/long/test.parquet` or all `data/vision/*.parquet` shards from the downloaded directory.
+
+For FRIDA image inference, start the pooling server with the corresponding model's alias and vLLM options from `inference.py`. Run `python frida_18b/image.py --data razvilka-data/data/vision/*.parquet --output frida-image.jsonl`, or use `frida_28b/image.py` for the larger checkpoint.
+
+For KnowLine-31B-Gen2, use two H100 80 GB GPUs and the model's dependencies. Run `python knowline_31b/inference.py --data razvilka-data/data/long/test.parquet --output knowline-long.jsonl`. This runner uses the pinned model's prompt layout and temperatures, BF16 vLLM, and batches of eight requests. It also accepts Short text.
+
+## T-Decision checkpoints
+
+Each checkpoint has a pinned BF16 entry point. The runner accepts a local JSONL file or Parquet shards from one subset. Vision shards must contain the original image bytes. A completed run saves the raw decision, predicted label, gold, input hashes and counts.
+
+| Model | Entry point |
+|---|---|
+| T-Decision-1 0.8B | [inference.py](t_decision_0_8b/inference.py) |
+| T-Decision-1 2B | [inference.py](t_decision_2b/inference.py) |
+| T-Decision-1 4B | [inference.py](t_decision_4b/inference.py) |
+| T-Decision-1 9B | [inference.py](t_decision_9b/inference.py) |
+| T-Decision-1 27B | [inference.py](t_decision_27b/inference.py) |
+
+With vLLM 0.34 and the checkpoint adapter dependencies installed, print and start the pinned server command. Once it is ready, run inference in another shell with a fresh output path.
+
+```bash
+python t_decision_4b/inference.py --serve-command
+python t_decision_4b/inference.py --data long-v4.parquet --output t-decision-4b-long.jsonl
+```
+
+## Hosted decision models
+
+Use the dated OpenRouter IDs for [Jev 1.14](jev_1_14/inference.py), [Gemini Decision 1](gemini_decision_1/inference.py) and [GPT-6 Luna Decisions](gpt_6_luna_decisions/inference.py). With `OPENROUTER_API_KEY` set, supply `--data` and `--output` as in the T-Decision example. Image requests use the historical resize settings. Retries handle temporary rate limits. An explicit refusal remains unanswered in the denominator.
+
+## Additional 4B models
+
+For [ru-decision-4b](ru_decision_4b/inference.py), run `python ru_decision_4b/inference.py --subset long --data long-v4.parquet --output-dir ru-4b-long` under vLLM 0.34.0. The entry point pins the LoRA and base revisions and reads the released letter tokens. The model accepts text inputs and 24 labels per question.
+
+For [StartLux 4B Instant](startlux_4b/inference.py), install the [official plugin](https://github.com/StartLuxLabs/StartLux-Decision/tree/f081ff143392d19b4c0a428015daea14a07c1fa3) at that revision with vLLM 0.31.0. Serve the pinned weight snapshot under its revision directory.
+
+```bash
+MODEL=$(hf download startlux-models/StartLux-Decision-v1.1-4B-Instant --revision 416088f77cfce09633906a3675c7cd2e5dabcf10)
+startlux-decide serve --model "$MODEL" --launch-vllm --gpus 0 --max-model-len 131072
+```
+
+In another shell run `python startlux_4b/inference.py --data long-v4.parquet --output startlux-long.jsonl`. The same entry point accepts self-contained vision shards.
+
+## FRIDA and Clef on short
+
+Each FRIDA and Clef directory also provides `long.py` for the quality-only long evaluation. Start the same pinned checkpoint with the alias and server settings in its `inference.py` and supply `--url`, `--data long-v4.parquet` and `--output` to `long.py`. Long uses all rows in the input and records context-limit responses in coverage.
 
 Run the four released checkpoints sequentially on one Linux H100 80 GB. Each arm uses the same 735 public requests in a deterministic order, BF16, eager execution, one request in flight and a persistent loopback HTTP connection. The scripts fetch immutable model and dataset revisions. The [pinned public test set](https://huggingface.co/datasets/artemsnegirev/razvilka/tree/a31c9404615592085e81f971c65896ab91afd179) has SHA-256 `0cfca0d07d1d4db2dc3a54663c7dd6f539b9a4e0fda1bf3f654580de2e64b5fc`.
 
 ## Run
+
+Each checkpoint has its own runnable inference script. Open a model's script to inspect its checkpoint revision, vLLM options, HTTP request and answer parsing.
+
+| Model | Inference script |
+| --- | --- |
+| FRIDA-Decisions-V2-1.8B | [frida_18b/inference.py](frida_18b/inference.py) |
+| FRIDA-Decisions-V2-28B-A2.5B | [frida_28b/inference.py](frida_28b/inference.py) |
+| Clef | [clef/inference.py](clef/inference.py) |
+| Clef Flash | [clef_flash/inference.py](clef_flash/inference.py) |
 
 From the repository root, create two Python 3.11 environments on the GPU host. The released FRIDA plugin uses vLLM 0.32.0. The Clef arms use the native vLLM 0.34.0 joint-schema endpoint.
 
@@ -16,14 +71,16 @@ set -e
 export OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 VLLM_NO_USAGE_STATS=1
 scripts=benchmarks/razvilka/measurements
 out=runs/razvilka-short
-.venv-clef/bin/python "$scripts/run_short.py" clef-flash --out "$out"
-.venv-clef/bin/python "$scripts/run_short.py" clef --out "$out"
-.venv-frida/bin/python "$scripts/run_short.py" frida-18 --out "$out"
-.venv-frida/bin/python "$scripts/run_short.py" frida-28 --out "$out"
+.venv-clef/bin/python "$scripts/clef_flash/inference.py" --out "$out"
+.venv-clef/bin/python "$scripts/clef/inference.py" --out "$out"
+.venv-frida/bin/python "$scripts/frida_18b/inference.py" --out "$out"
+.venv-frida/bin/python "$scripts/frida_28b/inference.py" --out "$out"
 .venv-frida/bin/python "$scripts/report_short.py" "$out"
 ```
 
-The runner downloads the four model snapshots as needed. Allow disk space for all four BF16 checkpoints. The reference environments used torch 2.13.0 and Transformers 5.19.0 for FRIDA, and torch 2.14.0 and Transformers 5.22.2 for Clef. Each arm saves the installed versions, exact vLLM command, model and dataset revisions, and GPU UUID in `metadata.json`.
+To measure a single model, run its inference command in the corresponding environment. It downloads that checkpoint and writes `score.json` (correct, total, accuracy, p50 and p95), `predictions.jsonl`, `server.log` and `metadata.json` in its output directory. For example, the Clef Flash command writes to `runs/razvilka-short/clef-flash/`. After all four runs, `report_short.py` recomputes the scores and verifies the paired comparison.
+
+The reference environments used torch 2.13.0 and Transformers 5.19.0 for FRIDA, and torch 2.14.0 and Transformers 5.22.2 for Clef. Each model records its installed versions, exact vLLM command, model and dataset revisions, and GPU UUID in `metadata.json`.
 
 ## Requests, scoring and timing
 

@@ -1,0 +1,325 @@
+{
+  "dataset": "artemsnegirev/razvilka",
+  "dataset_revision": "a212bcbe9b123c4469bcbb6f8efa1f685458dfb6",
+  "configurations": [
+    "default",
+    "long_text",
+    "image"
+  ],
+  "models": [
+    {
+      "model": "ai-forever/FRIDA-Decisions-V2-1.8B",
+      "revision": "30dc5a7fe217d9b11a61866059c0d059ecb7cd38",
+      "results": {
+        "long_text": {
+          "correct": 2573,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "frida_18b/long_text.jsonl",
+          "inference": "../measurements/frida_18b/long.py"
+        },
+        "image": {
+          "correct": 3037,
+          "answered": 4030,
+          "total": 4030,
+          "predictions": "frida_18b/image.jsonl",
+          "inference": "../measurements/frida_18b/image.py"
+        }
+      }
+    },
+    {
+      "model": "ai-forever/FRIDA-Decisions-V2-28B-A2.5B",
+      "revision": "877bbc0d3d4250ffcd848b997de628fd3e8fa6b1",
+      "results": {
+        "long_text": {
+          "correct": 3252,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "frida_28b/long_text.jsonl",
+          "inference": "../measurements/frida_28b/long.py"
+        },
+        "image": {
+          "correct": 3264,
+          "answered": 4030,
+          "total": 4030,
+          "predictions": "frida_28b/image.jsonl",
+          "inference": "../measurements/frida_28b/image.py"
+        }
+      }
+    },
+    {
+      "model": "Cloudflare/clef",
+      "revision": "171287b2571042abec9e7b99752aee58216b0ed0",
+      "results": {
+        "long_text": {
+          "correct": 2995,
+          "answered": 4381,
+          "total": 4603,
+          "predictions": "clef/long_text.jsonl",
+          "inference": "../measurements/clef/long.py"
+        }
+      }
+    },
+    {
+      "model": "Cloudflare/clef-flash",
+      "revision": "22b75507981345858dd152fbd9a6f8c0c4068b0a",
+      "results": {
+        "long_text": {
+          "correct": 2745,
+          "answered": 4381,
+          "total": 4603,
+          "predictions": "clef_flash/long_text.jsonl",
+          "inference": "../measurements/clef_flash/long.py"
+        }
+      }
+    },
+    {
+      "model": "typesafe/jev-1.14-20261014",
+      "revision": "typesafe/jev-1.14-20261014",
+      "results": {
+        "default": {
+          "correct": 664,
+          "answered": 735,
+          "total": 735,
+          "predictions": "jev_1_14/default.jsonl",
+          "inference": "../measurements/jev_1_14/inference.py"
+        },
+        "long_text": {
+          "correct": 3303,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "jev_1_14/long_text.jsonl",
+          "inference": "../measurements/jev_1_14/inference.py"
+        },
+        "image": {
+          "correct": 3056,
+          "answered": 4030,
+          "total": 4030,
+          "predictions": "jev_1_14/image.jsonl",
+          "inference": "../measurements/jev_1_14/inference.py"
+        }
+      }
+    },
+    {
+      "model": "google/gemini-decision-1-20261111",
+      "revision": "google/gemini-decision-1-20261111",
+      "results": {
+        "default": {
+          "correct": 668,
+          "answered": 733,
+          "total": 735,
+          "predictions": "gemini_decision_1/default.jsonl",
+          "inference": "../measurements/gemini_decision_1/inference.py"
+        },
+        "long_text": {
+          "correct": 3470,
+          "answered": 4602,
+          "total": 4603,
+          "predictions": "gemini_decision_1/long_text.jsonl",
+          "inference": "../measurements/gemini_decision_1/inference.py"
+        },
+        "image": {
+          "correct": 3115,
+          "answered": 4030,
+          "total": 4030,
+          "predictions": "gemini_decision_1/image.jsonl",
+          "inference": "../measurements/gemini_decision_1/inference.py"
+        }
+      }
+    },
+    {
+      "model": "openai/gpt-6-luna-decisions-20261006",
+      "revision": "openai/gpt-6-luna-decisions-20261006",
+      "results": {
+        "default": {
+          "correct": 648,
+          "answered": 733,
+          "total": 735,
+          "predictions": "gpt_6_luna_decisions/default.jsonl",
+          "inference": "../measurements/gpt_6_luna_decisions/inference.py"
+        },
+        "long_text": {
+          "correct": 3259,
+          "answered": 4570,
+          "total": 4603,
+          "predictions": "gpt_6_luna_decisions/long_text.jsonl",
+          "inference": "../measurements/gpt_6_luna_decisions/inference.py"
+        },
+        "image": {
+          "correct": 2845,
+          "answered": 4024,
+          "total": 4030,
+          "predictions": "gpt_6_luna_decisions/image.jsonl",
+          "inference": "../measurements/gpt_6_luna_decisions/inference.py"
+        }
+      }
+    },
+    {
+      "model": "6E6E/ru-decision-4b",
+      "revision": "438a5f7a3161c919a9ee7db11747257af052fb85",
+      "results": {
+        "default": {
+          "correct": 632,
+          "answered": 735,
+          "total": 735,
+          "predictions": "ru_decision_4b/default.jsonl",
+          "inference": "../measurements/ru_decision_4b/inference.py"
+        },
+        "long_text": {
+          "correct": 2660,
+          "answered": 4245,
+          "total": 4603,
+          "predictions": "ru_decision_4b/long_text.jsonl",
+          "inference": "../measurements/ru_decision_4b/inference.py"
+        }
+      }
+    },
+    {
+      "model": "PelaAI/KnowLine-31B-Gen2",
+      "revision": "fd99a9ed2255d8a67dd47a44cc429e638f611593",
+      "results": {
+        "default": {
+          "correct": 678,
+          "answered": 735,
+          "total": 735,
+          "predictions": "knowline_31b/default.jsonl",
+          "inference": "../measurements/knowline_31b/inference.py"
+        },
+        "long_text": {
+          "correct": 3425,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "knowline_31b/long_text.jsonl",
+          "inference": "../measurements/knowline_31b/inference.py"
+        }
+      }
+    },
+    {
+      "model": "startlux-models/StartLux-Decision-v1.1-4B-Instant",
+      "revision": "416088f77cfce09633906a3675c7cd2e5dabcf10",
+      "results": {
+        "default": {
+          "correct": 631,
+          "answered": 735,
+          "total": 735,
+          "predictions": "startlux_4b/default.jsonl",
+          "inference": "../measurements/startlux_4b/inference.py"
+        },
+        "long_text": {
+          "correct": 3148,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "startlux_4b/long_text.jsonl",
+          "inference": "../measurements/startlux_4b/inference.py"
+        },
+        "image": {
+          "correct": 2993,
+          "answered": 4030,
+          "total": 4030,
+          "predictions": "startlux_4b/image.jsonl",
+          "inference": "../measurements/startlux_4b/inference.py"
+        }
+      }
+    },
+    {
+      "model": "t-tech/T-Decision-1-0.8B",
+      "revision": "5dc30f6f882da2d23cbadf9c26169d7f1594e27b",
+      "results": {
+        "long_text": {
+          "correct": 2324,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "t_decision_0_8b/long_text.jsonl",
+          "inference": "../measurements/t_decision_0_8b/inference.py"
+        },
+        "image": {
+          "correct": 2553,
+          "answered": 4030,
+          "total": 4030,
+          "predictions": "t_decision_0_8b/image.jsonl",
+          "inference": "../measurements/t_decision_0_8b/inference.py"
+        }
+      }
+    },
+    {
+      "model": "t-tech/T-Decision-1-2B",
+      "revision": "e950b63d2acc2a1bb91702fa24ea82594d1f743f",
+      "results": {
+        "long_text": {
+          "correct": 2607,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "t_decision_2b/long_text.jsonl",
+          "inference": "../measurements/t_decision_2b/inference.py"
+        },
+        "image": {
+          "correct": 2809,
+          "answered": 4030,
+          "total": 4030,
+          "predictions": "t_decision_2b/image.jsonl",
+          "inference": "../measurements/t_decision_2b/inference.py"
+        }
+      }
+    },
+    {
+      "model": "t-tech/T-Decision-1-4B",
+      "revision": "c3312e62e5b1d0a1b6cf06bee56eb5cbacd4ca6a",
+      "results": {
+        "long_text": {
+          "correct": 2822,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "t_decision_4b/long_text.jsonl",
+          "inference": "../measurements/t_decision_4b/inference.py"
+        },
+        "image": {
+          "correct": 2979,
+          "answered": 4030,
+          "total": 4030,
+          "predictions": "t_decision_4b/image.jsonl",
+          "inference": "../measurements/t_decision_4b/inference.py"
+        }
+      }
+    },
+    {
+      "model": "t-tech/T-Decision-1-9B",
+      "revision": "a034d52dd1010cdbb832b83f3d8e8332d4025b38",
+      "results": {
+        "long_text": {
+          "correct": 2854,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "t_decision_9b/long_text.jsonl",
+          "inference": "../measurements/t_decision_9b/inference.py"
+        },
+        "image": {
+          "correct": 3006,
+          "answered": 4030,
+          "total": 4030,
+          "predictions": "t_decision_9b/image.jsonl",
+          "inference": "../measurements/t_decision_9b/inference.py"
+        }
+      }
+    },
+    {
+      "model": "t-tech/T-Decision-1-27B",
+      "revision": "26e77203b657719967000fe6682bac465559cf6d",
+      "results": {
+        "long_text": {
+          "correct": 2962,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "t_decision_27b/long_text.jsonl",
+          "inference": "../measurements/t_decision_27b/inference.py"
+        },
+        "image": {
+          "correct": 3085,
+          "answered": 4030,
+          "total": 4030,
+          "predictions": "t_decision_27b/image.jsonl",
+          "inference": "../measurements/t_decision_27b/inference.py"
+        }
+      }
+    }
+  ]
+}
