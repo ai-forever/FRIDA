@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added [four-model vLLM measurement scripts](benchmarks/razvilka/measurements/) for accuracy and H100 latency on razvilka short.
+
 ## 2026-11-28 · FRIDA V2
 
 - The V2 release adds text and image retrieval with [FRIDA-Embeddings V2](embeddings/v2/inference/) and structured decisions over text and images with [FRIDA-Decisions V2](decisions/v2/inference/). [Decisions 0.5.0](https://github.com/ai-forever/FRIDA/releases/tag/decisions-v0.5.0) includes the V1 SDK and both generations of the vLLM plugin.

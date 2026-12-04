@@ -1,0 +1,735 @@
+{"id": "intents60-massive_intent-0000", "prediction": "qa_currency"}
+{"id": "intents60-massive_intent-0003", "prediction": "play_music"}
+{"id": "intents60-massive_intent-0005", "prediction": "iot_hue_lightoff"}
+{"id": "intents60-massive_intent-0006", "prediction": "alarm_query"}
+{"id": "intents60-massive_intent-0007", "prediction": "play_radio"}
+{"id": "intents60-massive_intent-0008", "prediction": "iot_hue_lightup"}
+{"id": "intents60-massive_intent-0010", "prediction": "qa_definition"}
+{"id": "intents60-massive_intent-0011", "prediction": "music_query"}
+{"id": "intents60-massive_intent-0013", "prediction": "iot_cleaning"}
+{"id": "intents60-massive_intent-0014", "prediction": "email_addcontact"}
+{"id": "intents60-massive_intent-0020", "prediction": "recommendation_movies"}
+{"id": "intents60-massive_intent-0021", "prediction": "audio_volume_down"}
+{"id": "intents60-massive_intent-0022", "prediction": "calendar_query"}
+{"id": "intents60-massive_intent-0024", "prediction": "play_audiobook"}
+{"id": "intents60-massive_intent-0025", "prediction": "takeaway_query"}
+{"id": "intents60-massive_intent-0028", "prediction": "cooking_recipe"}
+{"id": "intents60-massive_intent-0029", "prediction": "email_sendemail"}
+{"id": "intents60-massive_intent-0034", "prediction": "qa_maths"}
+{"id": "intents60-massive_intent-0036", "prediction": "iot_hue_lightchange"}
+{"id": "intents60-massive_intent-0039", "prediction": "play_podcasts"}
+{"id": "intents60-massive_intent-0040", "prediction": "music_likeness"}
+{"id": "intents60-massive_intent-0041", "prediction": "datetime_convert"}
+{"id": "intents60-massive_intent-0042", "prediction": "alarm_remove"}
+{"id": "intents60-massive_intent-0044", "prediction": "lists_remove"}
+{"id": "intents60-massive_intent-0047", "prediction": "iot_hue_lightdim"}
+{"id": "intents60-massive_intent-0048", "prediction": "iot_wemo_off"}
+{"id": "intents60-massive_intent-0051", "prediction": "recommendation_locations"}
+{"id": "intents60-massive_intent-0056", "prediction": "general_quirky"}
+{"id": "intents60-massive_intent-0062", "prediction": "email_query"}
+{"id": "intents60-massive_intent-0066", "prediction": "email_querycontact"}
+{"id": "intents60-massive_intent-0067", "prediction": "qa_factoid"}
+{"id": "intents60-massive_intent-0069", "prediction": "lists_createoradd"}
+{"id": "intents60-massive_intent-0071", "prediction": "datetime_query"}
+{"id": "intents60-massive_intent-0072", "prediction": "takeaway_order"}
+{"id": "intents60-massive_intent-0073", "prediction": "iot_coffee"}
+{"id": "intents60-massive_intent-0075", "prediction": "social_post"}
+{"id": "intents60-massive_intent-0077", "prediction": "iot_hue_lighton"}
+{"id": "intents60-massive_intent-0080", "prediction": "music_dislikeness"}
+{"id": "intents60-massive_intent-0081", "prediction": "social_query"}
+{"id": "intents60-massive_intent-0082", "prediction": "news_query"}
+{"id": "intents60-massive_intent-0085", "prediction": "general_joke"}
+{"id": "intents60-massive_intent-0087", "prediction": "music_settings"}
+{"id": "intents60-massive_intent-0091", "prediction": "audio_volume_mute"}
+{"id": "intents60-massive_intent-0093", "prediction": "recommendation_events"}
+{"id": "intents60-massive_intent-0094", "prediction": "calendar_set"}
+{"id": "intents60-massive_intent-0097", "prediction": "audio_volume_other"}
+{"id": "intents60-massive_intent-0101", "prediction": "calendar_remove"}
+{"id": "intents60-massive_intent-0109", "prediction": "audio_volume_up"}
+{"id": "intents60-massive_intent-0114", "prediction": "play_game"}
+{"id": "intents60-massive_intent-0115", "prediction": "lists_query"}
+{"id": "domain18-massive_scenario-0001", "prediction": "qa"}
+{"id": "domain18-massive_scenario-0002", "prediction": "email"}
+{"id": "domain18-massive_scenario-0006", "prediction": "calendar"}
+{"id": "domain18-massive_scenario-0007", "prediction": "transport"}
+{"id": "domain18-massive_scenario-0014", "prediction": "general"}
+{"id": "domain18-massive_scenario-0015", "prediction": "news"}
+{"id": "domain18-massive_scenario-0016", "prediction": "audio"}
+{"id": "domain18-massive_scenario-0017", "prediction": "play"}
+{"id": "domain18-massive_scenario-0020", "prediction": "transport"}
+{"id": "domain18-massive_scenario-0021", "prediction": "datetime"}
+{"id": "domain18-massive_scenario-0022", "prediction": "qa"}
+{"id": "domain18-massive_scenario-0026", "prediction": "audio"}
+{"id": "domain18-massive_scenario-0031", "prediction": "social"}
+{"id": "domain18-massive_scenario-0033", "prediction": "qa"}
+{"id": "domain18-massive_scenario-0034", "prediction": "iot"}
+{"id": "domain18-massive_scenario-0038", "prediction": "play"}
+{"id": "domain18-massive_scenario-0043", "prediction": "takeaway"}
+{"id": "domain18-massive_scenario-0046", "prediction": "general"}
+{"id": "domain18-massive_scenario-0050", "prediction": "cooking"}
+{"id": "domain18-massive_scenario-0053", "prediction": "cooking"}
+{"id": "domain18-massive_scenario-0056", "prediction": "datetime"}
+{"id": "domain18-massive_scenario-0059", "prediction": "general"}
+{"id": "domain18-massive_scenario-0064", "prediction": "general"}
+{"id": "domain18-massive_scenario-0066", "prediction": "alarm"}
+{"id": "domain18-massive_scenario-0067", "prediction": "lists"}
+{"id": "domain18-massive_scenario-0074", "prediction": "alarm"}
+{"id": "domain18-massive_scenario-0079", "prediction": "music"}
+{"id": "domain18-massive_scenario-0080", "prediction": "recommendation"}
+{"id": "domain18-massive_scenario-0081", "prediction": "music"}
+{"id": "domain18-massive_scenario-0082", "prediction": "news"}
+{"id": "domain18-massive_scenario-0084", "prediction": "datetime"}
+{"id": "domain18-massive_scenario-0085", "prediction": "qa"}
+{"id": "domain18-massive_scenario-0087", "prediction": "datetime"}
+{"id": "domain18-massive_scenario-0100", "prediction": "audio"}
+{"id": "domain18-massive_scenario-0102", "prediction": "lists"}
+{"id": "domain18-massive_scenario-0104", "prediction": "calendar"}
+{"id": "domain18-massive_scenario-0106", "prediction": "music"}
+{"id": "domain18-massive_scenario-0108", "prediction": "weather"}
+{"id": "domain18-massive_scenario-0109", "prediction": "iot"}
+{"id": "domain18-massive_scenario-0112", "prediction": "news"}
+{"id": "domain18-massive_scenario-0113", "prediction": "weather"}
+{"id": "domain18-massive_scenario-0118", "prediction": "general"}
+{"id": "domain18-massive_scenario-0119", "prediction": "social"}
+{"id": "domain18-massive_scenario-0124", "prediction": "iot"}
+{"id": "domain18-massive_scenario-0129", "prediction": "qa"}
+{"id": "domain18-massive_scenario-0130", "prediction": "datetime"}
+{"id": "domain18-massive_scenario-0133", "prediction": "qa"}
+{"id": "domain18-massive_scenario-0135", "prediction": "alarm"}
+{"id": "domain18-massive_scenario-0136", "prediction": "calendar"}
+{"id": "domain18-massive_scenario-0137", "prediction": "email"}
+{"id": "topics6-headline-0001", "prediction": "происшествия"}
+{"id": "topics6-headline-0004", "prediction": "экономика"}
+{"id": "topics6-headline-0007", "prediction": "экономика"}
+{"id": "topics6-headline-0017", "prediction": "экономика"}
+{"id": "topics6-headline-0022", "prediction": "политика"}
+{"id": "topics6-headline-0025", "prediction": "экономика"}
+{"id": "topics6-headline-0026", "prediction": "политика"}
+{"id": "topics6-headline-0029", "prediction": "происшествия"}
+{"id": "topics6-headline-0031", "prediction": "культура"}
+{"id": "topics6-headline-0032", "prediction": "спорт"}
+{"id": "topics6-headline-0035", "prediction": "политика"}
+{"id": "topics6-headline-0042", "prediction": "политика"}
+{"id": "topics6-headline-0043", "prediction": "культура"}
+{"id": "topics6-headline-0046", "prediction": "происшествия"}
+{"id": "topics6-headline-0047", "prediction": "спорт"}
+{"id": "topics6-headline-0048", "prediction": "экономика"}
+{"id": "topics6-headline-0049", "prediction": "политика"}
+{"id": "topics6-headline-0051", "prediction": "политика"}
+{"id": "topics6-headline-0056", "prediction": "политика"}
+{"id": "topics6-headline-0058", "prediction": "спорт"}
+{"id": "topics6-headline-0062", "prediction": "происшествия"}
+{"id": "topics6-headline-0065", "prediction": "происшествия"}
+{"id": "topics6-headline-0068", "prediction": "культура"}
+{"id": "topics6-headline-0069", "prediction": "наука"}
+{"id": "topics6-headline-0073", "prediction": "политика"}
+{"id": "topics6-headline-0078", "prediction": "политика"}
+{"id": "topics6-headline-0079", "prediction": "культура"}
+{"id": "topics6-headline-0082", "prediction": "политика"}
+{"id": "topics6-headline-0084", "prediction": "происшествия"}
+{"id": "topics6-headline-0085", "prediction": "наука"}
+{"id": "topics6-headline-0086", "prediction": "спорт"}
+{"id": "topics6-headline-0089", "prediction": "культура"}
+{"id": "topics6-headline-0093", "prediction": "экономика"}
+{"id": "topics6-headline-0094", "prediction": "спорт"}
+{"id": "topics6-headline-0096", "prediction": "экономика"}
+{"id": "topics6-headline-0101", "prediction": "культура"}
+{"id": "topics6-headline-0102", "prediction": "спорт"}
+{"id": "topics6-headline-0109", "prediction": "экономика"}
+{"id": "topics6-headline-0113", "prediction": "спорт"}
+{"id": "topics6-headline-0114", "prediction": "происшествия"}
+{"id": "topics6-headline-0116", "prediction": "происшествия"}
+{"id": "topics6-headline-0117", "prediction": "наука"}
+{"id": "topics6-headline-0118", "prediction": "наука"}
+{"id": "topics6-headline-0119", "prediction": "культура"}
+{"id": "topics6-headline-0120", "prediction": "спорт"}
+{"id": "topics6-headline-0129", "prediction": "экономика"}
+{"id": "topics6-headline-0140", "prediction": "наука"}
+{"id": "topics6-headline-0145", "prediction": "наука"}
+{"id": "topics6-headline-0146", "prediction": "наука"}
+{"id": "topics6-headline-0147", "prediction": "культура"}
+{"id": "grnti28-grnti-0002", "prediction": "Психология"}
+{"id": "grnti28-grnti-0005", "prediction": "Литература. Литературоведение. Устное народное творчество"}
+{"id": "grnti28-grnti-0009", "prediction": "Горное дело"}
+{"id": "grnti28-grnti-0012", "prediction": "Философия"}
+{"id": "grnti28-grnti-0014", "prediction": "Культура. Культурология"}
+{"id": "grnti28-grnti-0022", "prediction": "Математика"}
+{"id": "grnti28-grnti-0023", "prediction": "Социология"}
+{"id": "grnti28-grnti-0024", "prediction": "Политика и политические науки"}
+{"id": "grnti28-grnti-0025", "prediction": "Государство и право. Юридические науки"}
+{"id": "grnti28-grnti-0027", "prediction": "Искусство. Искусствоведение"}
+{"id": "grnti28-grnti-0028", "prediction": "Сельское и лесное хозяйство"}
+{"id": "grnti28-grnti-0040", "prediction": "Экономика и экономические науки"}
+{"id": "grnti28-grnti-0041", "prediction": "Политика и политические науки"}
+{"id": "grnti28-grnti-0045", "prediction": "Горное дело"}
+{"id": "grnti28-grnti-0046", "prediction": "Строительство. Архитектура"}
+{"id": "grnti28-grnti-0047", "prediction": "Геология"}
+{"id": "grnti28-grnti-0048", "prediction": "Социология"}
+{"id": "grnti28-grnti-0050", "prediction": "Транспорт"}
+{"id": "grnti28-grnti-0052", "prediction": "Физика"}
+{"id": "grnti28-grnti-0055", "prediction": "Языкознание"}
+{"id": "grnti28-grnti-0057", "prediction": "Культура. Культурология"}
+{"id": "grnti28-grnti-0058", "prediction": "Биология"}
+{"id": "grnti28-grnti-0059", "prediction": "Растениеводство"}
+{"id": "grnti28-grnti-0060", "prediction": "Биология"}
+{"id": "grnti28-grnti-0061", "prediction": "Физическая культура и спорт"}
+{"id": "grnti28-grnti-0062", "prediction": "Геология"}
+{"id": "grnti28-grnti-0066", "prediction": "Искусство. Искусствоведение"}
+{"id": "grnti28-grnti-0072", "prediction": "Физика"}
+{"id": "grnti28-grnti-0073", "prediction": "Медицина и здравоохранение"}
+{"id": "grnti28-grnti-0078", "prediction": "Машиностроение"}
+{"id": "grnti28-grnti-0079", "prediction": "Химия"}
+{"id": "grnti28-grnti-0080", "prediction": "Психология"}
+{"id": "grnti28-grnti-0081", "prediction": "Транспорт"}
+{"id": "grnti28-grnti-0083", "prediction": "Литература. Литературоведение. Устное народное творчество"}
+{"id": "grnti28-grnti-0084", "prediction": "История. исторические науки"}
+{"id": "grnti28-grnti-0085", "prediction": "Государство и право. Юридические науки"}
+{"id": "grnti28-grnti-0086", "prediction": "Растениеводство"}
+{"id": "grnti28-grnti-0087", "prediction": "Культура. Культурология"}
+{"id": "grnti28-grnti-0088", "prediction": "Сельское и лесное хозяйство"}
+{"id": "grnti28-grnti-0091", "prediction": "Машиностроение"}
+{"id": "grnti28-grnti-0099", "prediction": "Пищевая промышленность"}
+{"id": "grnti28-grnti-0100", "prediction": "Физика"}
+{"id": "grnti28-grnti-0101", "prediction": "Пищевая промышленность"}
+{"id": "grnti28-grnti-0103", "prediction": "Автоматика. Вычислительная техника"}
+{"id": "grnti28-grnti-0105", "prediction": "Народное образование. Педагогика"}
+{"id": "grnti28-grnti-0106", "prediction": "Энергетика"}
+{"id": "grnti28-grnti-0107", "prediction": "Медицина и здравоохранение"}
+{"id": "grnti28-grnti-0109", "prediction": "Строительство. Архитектура"}
+{"id": "grnti28-grnti-0110", "prediction": "История. исторические науки"}
+{"id": "grnti28-grnti-0111", "prediction": "Автоматика. Вычислительная техника"}
+{"id": "oecd29-oecd-0006", "prediction": "СМИ и массовые коммуникации"}
+{"id": "oecd29-oecd-0007", "prediction": "Физика и астрономия"}
+{"id": "oecd29-oecd-0010", "prediction": "История и археология"}
+{"id": "oecd29-oecd-0013", "prediction": "Математика"}
+{"id": "oecd29-oecd-0014", "prediction": "Науки о здоровье"}
+{"id": "oecd29-oecd-0015", "prediction": "СМИ и массовые коммуникации"}
+{"id": "oecd29-oecd-0017", "prediction": "Право"}
+{"id": "oecd29-oecd-0020", "prediction": "Искусствоведение"}
+{"id": "oecd29-oecd-0023", "prediction": "Клиническая медицина"}
+{"id": "oecd29-oecd-0024", "prediction": "Науки о здоровье"}
+{"id": "oecd29-oecd-0031", "prediction": "Химические науки"}
+{"id": "oecd29-oecd-0032", "prediction": "Сельское хозяйство, лесное хозяйство, рыбное хозяйство"}
+{"id": "oecd29-oecd-0033", "prediction": "Экономика и бизнес"}
+{"id": "oecd29-oecd-0035", "prediction": "Строительство и архитектура"}
+{"id": "oecd29-oecd-0037", "prediction": "Прочие технологии"}
+{"id": "oecd29-oecd-0039", "prediction": "Науки о Земле и смежные экологические науки"}
+{"id": "oecd29-oecd-0042", "prediction": "Философия, этика, религиоведение"}
+{"id": "oecd29-oecd-0043", "prediction": "Клиническая медицина"}
+{"id": "oecd29-oecd-0045", "prediction": "Политологические науки"}
+{"id": "oecd29-oecd-0046", "prediction": "Право"}
+{"id": "oecd29-oecd-0049", "prediction": "Энергетика и рациональное природопользование"}
+{"id": "oecd29-oecd-0050", "prediction": "Механика и машиностроение"}
+{"id": "oecd29-oecd-0053", "prediction": "Искусствоведение"}
+{"id": "oecd29-oecd-0055", "prediction": "Электротехника, электронная техника, информационные технологии"}
+{"id": "oecd29-oecd-0058", "prediction": "Математика"}
+{"id": "oecd29-oecd-0060", "prediction": "Право"}
+{"id": "oecd29-oecd-0065", "prediction": "Науки об образовании"}
+{"id": "oecd29-oecd-0066", "prediction": "Социологические науки"}
+{"id": "oecd29-oecd-0067", "prediction": "Ветеринарные науки"}
+{"id": "oecd29-oecd-0068", "prediction": "Энергетика и рациональное природопользование"}
+{"id": "oecd29-oecd-0071", "prediction": "Сельское хозяйство, лесное хозяйство, рыбное хозяйство"}
+{"id": "oecd29-oecd-0072", "prediction": "Науки об образовании"}
+{"id": "oecd29-oecd-0073", "prediction": "Технологии материалов"}
+{"id": "oecd29-oecd-0076", "prediction": "Животноводство и молочное дело"}
+{"id": "oecd29-oecd-0082", "prediction": "Психологические науки"}
+{"id": "oecd29-oecd-0083", "prediction": "Химические науки"}
+{"id": "oecd29-oecd-0089", "prediction": "Механика и машиностроение"}
+{"id": "oecd29-oecd-0090", "prediction": "Химические технологии"}
+{"id": "oecd29-oecd-0092", "prediction": "Социологические науки"}
+{"id": "oecd29-oecd-0093", "prediction": "Политологические науки"}
+{"id": "oecd29-oecd-0094", "prediction": "Строительство и архитектура"}
+{"id": "oecd29-oecd-0102", "prediction": "Биологические науки"}
+{"id": "oecd29-oecd-0103", "prediction": "Философия, этика, религиоведение"}
+{"id": "oecd29-oecd-0104", "prediction": "Ветеринарные науки"}
+{"id": "oecd29-oecd-0106", "prediction": "Биологические науки"}
+{"id": "oecd29-oecd-0107", "prediction": "История и археология"}
+{"id": "oecd29-oecd-0108", "prediction": "Языкознание и литература"}
+{"id": "oecd29-oecd-0110", "prediction": "Животноводство и молочное дело"}
+{"id": "oecd29-oecd-0112", "prediction": "Физика и астрономия"}
+{"id": "oecd29-oecd-0115", "prediction": "Технологии материалов"}
+{"id": "sentiment3-rureviews-0000", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0003", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0004", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0005", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0008", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0011", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0013", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0017", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0020", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0021", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0022", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0030", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0032", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0033", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0035", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0037", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0041", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0042", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0047", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0049", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0050", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0052", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0053", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0055", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0057", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0059", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0060", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0061", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0064", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0065", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0067", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0070", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0071", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0072", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0076", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0077", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0079", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0081", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0084", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0088", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0089", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0095", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0096", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0097", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0101", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0102", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0108", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0111", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0113", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0116", "prediction": "positive"}
+{"id": "sentiment_film3-kinopoisk-0002", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0004", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0005", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0014", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0018", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0019", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0021", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0022", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0023", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0025", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0026", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0029", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0034", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0035", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0038", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0039", "prediction": "Neutral"}
+{"id": "sentiment_film3-kinopoisk-0040", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0045", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0048", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0053", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0055", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0056", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0061", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0062", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0065", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0068", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0069", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0071", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0072", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0075", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0078", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0079", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0081", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0084", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0086", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0089", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0090", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0091", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0094", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0099", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0101", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0102", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0107", "prediction": "Neutral"}
+{"id": "sentiment_film3-kinopoisk-0108", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0110", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0113", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0114", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0115", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0116", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0117", "prediction": "Bad"}
+{"id": "emotion_choice-cedr-0000", "prediction": "грусть"}
+{"id": "emotion_choice-cedr-0001", "prediction": "грусть"}
+{"id": "emotion_choice-cedr-0002", "prediction": "грусть"}
+{"id": "emotion_choice-cedr-0005", "prediction": "грусть"}
+{"id": "emotion_choice-cedr-0007", "prediction": "грусть"}
+{"id": "emotion_choice-cedr-0013", "prediction": "злость"}
+{"id": "emotion_choice-cedr-0014", "prediction": "злость"}
+{"id": "emotion_choice-cedr-0015", "prediction": "злость"}
+{"id": "emotion_choice-cedr-0016", "prediction": "злость"}
+{"id": "emotion_choice-cedr-0019", "prediction": "нет эмоции"}
+{"id": "emotion_choice-cedr-0020", "prediction": "страх"}
+{"id": "emotion_choice-cedr-0023", "prediction": "нет эмоции"}
+{"id": "emotion_choice-cedr-0025", "prediction": "нет эмоции"}
+{"id": "emotion_choice-cedr-0027", "prediction": "радость"}
+{"id": "emotion_choice-cedr-0028", "prediction": "радость"}
+{"id": "emotion_choice-cedr-0030", "prediction": "радость"}
+{"id": "emotion_choice-cedr-0031", "prediction": "радость"}
+{"id": "emotion_choice-cedr-0033", "prediction": "радость"}
+{"id": "emotion_choice-cedr-0034", "prediction": "страх"}
+{"id": "emotion_choice-cedr-0036", "prediction": "страх"}
+{"id": "emotion_choice-cedr-0040", "prediction": "страх"}
+{"id": "emotion_choice-cedr-0041", "prediction": "страх"}
+{"id": "emotion_choice-cedr-0042", "prediction": "удивление"}
+{"id": "emotion_choice-cedr-0044", "prediction": "удивление"}
+{"id": "emotion_choice-cedr-0045", "prediction": "удивление"}
+{"id": "emotion_choice-cedr-0047", "prediction": "удивление"}
+{"id": "emotion_choice-cedr-0048", "prediction": "удивление"}
+{"id": "emotion_choice-cedr-0049", "prediction": "удивление"}
+{"id": "emotion_choice-cedr-0101", "prediction": "грусть"}
+{"id": "emotion_choice-cedr-0102", "prediction": "грусть"}
+{"id": "emotion_choice-cedr-0103", "prediction": "грусть"}
+{"id": "emotion_choice-cedr-0104", "prediction": "грусть"}
+{"id": "emotion_choice-cedr-0111", "prediction": "злость"}
+{"id": "emotion_choice-cedr-0112", "prediction": "злость"}
+{"id": "emotion_choice-cedr-0113", "prediction": "злость"}
+{"id": "emotion_choice-cedr-0116", "prediction": "нет эмоции"}
+{"id": "emotion_choice-cedr-0118", "prediction": "удивление"}
+{"id": "emotion_choice-cedr-0119", "prediction": "нет эмоции"}
+{"id": "emotion_choice-cedr-0121", "prediction": "нет эмоции"}
+{"id": "emotion_choice-cedr-0122", "prediction": "нет эмоции"}
+{"id": "emotion_choice-cedr-0125", "prediction": "злость"}
+{"id": "emotion_choice-cedr-0126", "prediction": "радость"}
+{"id": "emotion_choice-cedr-0127", "prediction": "радость"}
+{"id": "emotion_choice-cedr-0128", "prediction": "радость"}
+{"id": "emotion_choice-cedr-0133", "prediction": "страх"}
+{"id": "emotion_choice-cedr-0134", "prediction": "страх"}
+{"id": "emotion_choice-cedr-0137", "prediction": "грусть"}
+{"id": "emotion_choice-cedr-0138", "prediction": "страх"}
+{"id": "emotion_choice-cedr-0142", "prediction": "удивление"}
+{"id": "emotion_choice-cedr-0143", "prediction": "удивление"}
+{"id": "entity_sentiment-rusentne-2000", "prediction": "Отрицательная"}
+{"id": "entity_sentiment-rusentne-2005", "prediction": "Отрицательная"}
+{"id": "entity_sentiment-rusentne-2006", "prediction": "Отрицательная"}
+{"id": "entity_sentiment-rusentne-2008", "prediction": "Отрицательная"}
+{"id": "entity_sentiment-rusentne-2010", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2014", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2017", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2018", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2021", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2022", "prediction": "Положительная"}
+{"id": "entity_sentiment-rusentne-2026", "prediction": "Положительная"}
+{"id": "entity_sentiment-rusentne-2028", "prediction": "Отрицательная"}
+{"id": "entity_sentiment-rusentne-2030", "prediction": "Положительная"}
+{"id": "entity_sentiment-rusentne-2032", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2033", "prediction": "Положительная"}
+{"id": "entity_sentiment-rusentne-2034", "prediction": "Положительная"}
+{"id": "entity_sentiment-rusentne-2036", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2040", "prediction": "Положительная"}
+{"id": "entity_sentiment-rusentne-2045", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2046", "prediction": "Отрицательная"}
+{"id": "entity_sentiment-rusentne-2047", "prediction": "Отрицательная"}
+{"id": "entity_sentiment-rusentne-2048", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2058", "prediction": "Отрицательная"}
+{"id": "entity_sentiment-rusentne-2061", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2063", "prediction": "Отрицательная"}
+{"id": "entity_sentiment-rusentne-2064", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2065", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2069", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2073", "prediction": "Положительная"}
+{"id": "entity_sentiment-rusentne-2074", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2075", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2076", "prediction": "Отрицательная"}
+{"id": "entity_sentiment-rusentne-2078", "prediction": "Положительная"}
+{"id": "entity_sentiment-rusentne-2083", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2089", "prediction": "Отрицательная"}
+{"id": "entity_sentiment-rusentne-2091", "prediction": "Положительная"}
+{"id": "entity_sentiment-rusentne-2092", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2100", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2107", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2122", "prediction": "Отрицательная"}
+{"id": "entity_sentiment-rusentne-2135", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2139", "prediction": "Положительная"}
+{"id": "entity_sentiment-rusentne-2140", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2147", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2152", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2156", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2157", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2160", "prediction": "Нейтральная"}
+{"id": "entity_sentiment-rusentne-2161", "prediction": "Отрицательная"}
+{"id": "entity_sentiment-rusentne-2164", "prediction": "Отрицательная"}
+{"id": "intensity4-brighter_intensity-1003", "prediction": "2"}
+{"id": "intensity4-brighter_intensity-1004", "prediction": "3"}
+{"id": "intensity4-brighter_intensity-1005", "prediction": "3"}
+{"id": "intensity4-brighter_intensity-1007", "prediction": "2"}
+{"id": "intensity4-brighter_intensity-1009", "prediction": "3"}
+{"id": "intensity4-brighter_intensity-1011", "prediction": "3"}
+{"id": "intensity4-brighter_intensity-1013", "prediction": "1"}
+{"id": "intensity4-brighter_intensity-1017", "prediction": "2"}
+{"id": "intensity4-brighter_intensity-1019", "prediction": "2"}
+{"id": "intensity4-brighter_intensity-1020", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1021", "prediction": "2"}
+{"id": "intensity4-brighter_intensity-1023", "prediction": "1"}
+{"id": "intensity4-brighter_intensity-1029", "prediction": "3"}
+{"id": "intensity4-brighter_intensity-1033", "prediction": "3"}
+{"id": "intensity4-brighter_intensity-1034", "prediction": "1"}
+{"id": "intensity4-brighter_intensity-1037", "prediction": "1"}
+{"id": "intensity4-brighter_intensity-1041", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1045", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1047", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1049", "prediction": "1"}
+{"id": "intensity4-brighter_intensity-1050", "prediction": "2"}
+{"id": "intensity4-brighter_intensity-1051", "prediction": "3"}
+{"id": "intensity4-brighter_intensity-1052", "prediction": "3"}
+{"id": "intensity4-brighter_intensity-1054", "prediction": "2"}
+{"id": "intensity4-brighter_intensity-1056", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1061", "prediction": "2"}
+{"id": "intensity4-brighter_intensity-1062", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1064", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1066", "prediction": "1"}
+{"id": "intensity4-brighter_intensity-1068", "prediction": "2"}
+{"id": "intensity4-brighter_intensity-1071", "prediction": "3"}
+{"id": "intensity4-brighter_intensity-1072", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1073", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1079", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1081", "prediction": "2"}
+{"id": "intensity4-brighter_intensity-1082", "prediction": "1"}
+{"id": "intensity4-brighter_intensity-1085", "prediction": "1"}
+{"id": "intensity4-brighter_intensity-1088", "prediction": "3"}
+{"id": "intensity4-brighter_intensity-1091", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1100", "prediction": "2"}
+{"id": "intensity4-brighter_intensity-1104", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1105", "prediction": "1"}
+{"id": "intensity4-brighter_intensity-1107", "prediction": "2"}
+{"id": "intensity4-brighter_intensity-1108", "prediction": "2"}
+{"id": "intensity4-brighter_intensity-1111", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1115", "prediction": "0"}
+{"id": "relevance_list-miracl-0001", "prediction": "2"}
+{"id": "relevance_list-miracl-0002", "prediction": "3"}
+{"id": "relevance_list-miracl-0004", "prediction": "5"}
+{"id": "relevance_list-miracl-0007", "prediction": "3"}
+{"id": "relevance_list-miracl-0009", "prediction": "1"}
+{"id": "relevance_list-miracl-0010", "prediction": "1"}
+{"id": "relevance_list-miracl-0011", "prediction": "2"}
+{"id": "relevance_list-miracl-0012", "prediction": "3"}
+{"id": "relevance_list-miracl-0014", "prediction": "5"}
+{"id": "relevance_list-miracl-0015", "prediction": "1"}
+{"id": "relevance_list-miracl-0017", "prediction": "3"}
+{"id": "relevance_list-miracl-0018", "prediction": "4"}
+{"id": "relevance_list-miracl-0021", "prediction": "2"}
+{"id": "relevance_list-miracl-0022", "prediction": "3"}
+{"id": "relevance_list-miracl-0023", "prediction": "4"}
+{"id": "relevance_list-miracl-0024", "prediction": "2"}
+{"id": "relevance_list-miracl-0025", "prediction": "1"}
+{"id": "relevance_list-miracl-0026", "prediction": "2"}
+{"id": "relevance_list-miracl-0027", "prediction": "3"}
+{"id": "relevance_list-miracl-0028", "prediction": "4"}
+{"id": "relevance_list-miracl-0030", "prediction": "1"}
+{"id": "relevance_list-miracl-0031", "prediction": "2"}
+{"id": "relevance_list-miracl-0033", "prediction": "4"}
+{"id": "relevance_list-miracl-0034", "prediction": "5"}
+{"id": "relevance_list-miracl-0037", "prediction": "3"}
+{"id": "relevance_list-miracl-0039", "prediction": "5"}
+{"id": "relevance_list-miracl-0040", "prediction": "1"}
+{"id": "relevance_list-miracl-0043", "prediction": "4"}
+{"id": "relevance_list-miracl-0044", "prediction": "5"}
+{"id": "relevance_list-miracl-0046", "prediction": "2"}
+{"id": "relevance_list-miracl-0047", "prediction": "3"}
+{"id": "relevance_list-miracl-0049", "prediction": null}
+{"id": "relevance_list-miracl-0101", "prediction": "1"}
+{"id": "relevance_list-miracl-0102", "prediction": null}
+{"id": "relevance_list-miracl-0103", "prediction": "5"}
+{"id": "relevance_list-miracl-0105", "prediction": "2"}
+{"id": "relevance_list-miracl-0106", "prediction": "4"}
+{"id": "relevance_list-miracl-0107", "prediction": "2"}
+{"id": "relevance_list-miracl-0108", "prediction": "2"}
+{"id": "relevance_list-miracl-0109", "prediction": "3"}
+{"id": "relevance_list-miracl-0110", "prediction": "1"}
+{"id": "relevance_list-miracl-0112", "prediction": "4"}
+{"id": "relevance_list-miracl-0113", "prediction": "4"}
+{"id": "relevance_list-miracl-0117", "prediction": "2"}
+{"id": "relevance_list-miracl-0119", "prediction": "1"}
+{"id": "relevance_list-miracl-0128", "prediction": "3"}
+{"id": "relevance_list-miracl-0131", "prediction": "4"}
+{"id": "relevance_list-miracl-0132", "prediction": "1"}
+{"id": "relevance_list-miracl-0134", "prediction": "4"}
+{"id": "relevance_list-miracl-0138", "prediction": "1"}
+{"id": "task_type35-pollux_instructions-0000", "prediction": "Анализ данных"}
+{"id": "task_type35-pollux_instructions-0002", "prediction": "Выделить из текста"}
+{"id": "task_type35-pollux_instructions-0003", "prediction": "Дать рекомендации"}
+{"id": "task_type35-pollux_instructions-0004", "prediction": "Прикладной брейншторминг"}
+{"id": "task_type35-pollux_instructions-0005", "prediction": "Задачи про слова (Редакторский брейншторм)"}
+{"id": "task_type35-pollux_instructions-0007", "prediction": "ИИ как персонаж (экспертная ситуация)"}
+{"id": "task_type35-pollux_instructions-0008", "prediction": "Изменить код"}
+{"id": "task_type35-pollux_instructions-0009", "prediction": "Интерпретация текста (субъективная оценка)"}
+{"id": "task_type35-pollux_instructions-0011", "prediction": "Логические задачи"}
+{"id": "task_type35-pollux_instructions-0012", "prediction": "Написать инструкцию"}
+{"id": "task_type35-pollux_instructions-0013", "prediction": "Написать код"}
+{"id": "task_type35-pollux_instructions-0015", "prediction": "Написать официально-деловой текст"}
+{"id": "task_type35-pollux_instructions-0016", "prediction": "Написать художественный текст"}
+{"id": "task_type35-pollux_instructions-0017", "prediction": "Написать художественный текст"}
+{"id": "task_type35-pollux_instructions-0018", "prediction": "Общий брейншторминг"}
+{"id": "task_type35-pollux_instructions-0019", "prediction": "Объяснить концепт"}
+{"id": "task_type35-pollux_instructions-0020", "prediction": "Отредактировать текст"}
+{"id": "task_type35-pollux_instructions-0021", "prediction": "Оценить текст"}
+{"id": "task_type35-pollux_instructions-0022", "prediction": "Перевод на русский или английский"}
+{"id": "task_type35-pollux_instructions-0024", "prediction": "Придумать вопрос к тексту"}
+{"id": "task_type35-pollux_instructions-0025", "prediction": "Прикладной брейншторминг"}
+{"id": "task_type35-pollux_instructions-0026", "prediction": "Проанализировать код"}
+{"id": "task_type35-pollux_instructions-0027", "prediction": "Проверить факт"}
+{"id": "task_type35-pollux_instructions-0028", "prediction": "Решить задачу (STEM)"}
+{"id": "task_type35-pollux_instructions-0030", "prediction": "Составить план текста"}
+{"id": "task_type35-pollux_instructions-0031", "prediction": "Стайл-трансфер"}
+{"id": "task_type35-pollux_instructions-0032", "prediction": "Суммаризация"}
+{"id": "task_type35-pollux_instructions-0033", "prediction": "Творческий брейншторминг"}
+{"id": "task_type35-pollux_instructions-0035", "prediction": "Анализ данных"}
+{"id": "task_type35-pollux_instructions-0036", "prediction": "Анализ данных"}
+{"id": "task_type35-pollux_instructions-0037", "prediction": "Выделить из текста"}
+{"id": "task_type35-pollux_instructions-0039", "prediction": "Дать совет"}
+{"id": "task_type35-pollux_instructions-0040", "prediction": "Задачи про слова (Редакторский брейншторм)"}
+{"id": "task_type35-pollux_instructions-0041", "prediction": "ИИ как персонаж (бытовая ситуация)"}
+{"id": "task_type35-pollux_instructions-0043", "prediction": "Изменить код"}
+{"id": "task_type35-pollux_instructions-0044", "prediction": "Информационный поиск"}
+{"id": "task_type35-pollux_instructions-0045", "prediction": "Логические задачи"}
+{"id": "task_type35-pollux_instructions-0046", "prediction": "Написать инструкцию"}
+{"id": "task_type35-pollux_instructions-0047", "prediction": "Написать код"}
+{"id": "task_type35-pollux_instructions-0048", "prediction": "Прикладной брейншторминг"}
+{"id": "task_type35-pollux_instructions-0049", "prediction": "Написать официально-деловой текст"}
+{"id": "task_type35-pollux_instructions-0200", "prediction": "ИИ как персонаж (бытовая ситуация)"}
+{"id": "task_type35-pollux_instructions-0204", "prediction": "Написать научный текст"}
+{"id": "task_type35-pollux_instructions-0206", "prediction": "Перефразировать текст"}
+{"id": "task_type35-pollux_instructions-0207", "prediction": "Перефразировать текст"}
+{"id": "task_type35-pollux_instructions-0208", "prediction": "Составить план действий"}
+{"id": "task_type35-pollux_instructions-0209", "prediction": "Составить план действий"}
+{"id": "task_type35-pollux_instructions-0210", "prediction": "Угадать объект по описанию"}
+{"id": "task_type35-pollux_instructions-0211", "prediction": "Угадать объект по описанию"}
+{"id": "task_type35-pollux_instructions-0212", "prediction": "Дать рекомендации"}
+{"id": "toxicity-textdetox-0003", "prediction": false}
+{"id": "toxicity-textdetox-0007", "prediction": true}
+{"id": "toxicity-textdetox-0010", "prediction": true}
+{"id": "toxicity-textdetox-0011", "prediction": false}
+{"id": "toxicity-textdetox-0013", "prediction": true}
+{"id": "toxicity-textdetox-0014", "prediction": true}
+{"id": "toxicity-textdetox-0015", "prediction": false}
+{"id": "toxicity-textdetox-0019", "prediction": true}
+{"id": "toxicity-textdetox-0020", "prediction": true}
+{"id": "toxicity-textdetox-0026", "prediction": true}
+{"id": "toxicity-textdetox-0029", "prediction": false}
+{"id": "toxicity-textdetox-0031", "prediction": true}
+{"id": "toxicity-textdetox-0032", "prediction": true}
+{"id": "toxicity-textdetox-0033", "prediction": false}
+{"id": "toxicity-textdetox-0036", "prediction": false}
+{"id": "toxicity-textdetox-0037", "prediction": false}
+{"id": "toxicity-textdetox-0041", "prediction": false}
+{"id": "toxicity-textdetox-0045", "prediction": true}
+{"id": "toxicity-textdetox-0046", "prediction": true}
+{"id": "toxicity-textdetox-0054", "prediction": true}
+{"id": "toxicity-textdetox-0055", "prediction": false}
+{"id": "toxicity-textdetox-0059", "prediction": false}
+{"id": "toxicity-textdetox-0060", "prediction": false}
+{"id": "toxicity-textdetox-0061", "prediction": true}
+{"id": "toxicity-textdetox-0075", "prediction": false}
+{"id": "toxicity-textdetox-0076", "prediction": true}
+{"id": "toxicity-textdetox-0079", "prediction": false}
+{"id": "toxicity-textdetox-0084", "prediction": false}
+{"id": "toxicity-textdetox-0085", "prediction": true}
+{"id": "toxicity-textdetox-0086", "prediction": true}
+{"id": "toxicity-textdetox-0090", "prediction": true}
+{"id": "toxicity-textdetox-0095", "prediction": false}
+{"id": "toxicity-textdetox-0102", "prediction": false}
+{"id": "toxicity-textdetox-0103", "prediction": false}
+{"id": "toxicity-textdetox-0105", "prediction": true}
+{"id": "toxicity-textdetox-0106", "prediction": true}
+{"id": "toxicity-textdetox-0116", "prediction": true}
+{"id": "toxicity-textdetox-0120", "prediction": false}
+{"id": "toxicity-textdetox-0124", "prediction": true}
+{"id": "toxicity-textdetox-0127", "prediction": false}
+{"id": "toxicity-textdetox-0129", "prediction": true}
+{"id": "toxicity-textdetox-0132", "prediction": true}
+{"id": "toxicity-textdetox-0135", "prediction": true}
+{"id": "toxicity-textdetox-0139", "prediction": false}
+{"id": "toxicity-textdetox-0140", "prediction": false}
+{"id": "toxicity-textdetox-0147", "prediction": true}
+{"id": "toxicity-textdetox-0154", "prediction": true}
+{"id": "toxicity-textdetox-0156", "prediction": true}
+{"id": "inappropriate-inappropriate-0004", "prediction": false}
+{"id": "inappropriate-inappropriate-0023", "prediction": true}
+{"id": "inappropriate-inappropriate-0032", "prediction": true}
+{"id": "inappropriate-inappropriate-0044", "prediction": true}
+{"id": "inappropriate-inappropriate-0049", "prediction": true}
+{"id": "inappropriate-inappropriate-0079", "prediction": true}
+{"id": "inappropriate-inappropriate-0082", "prediction": true}
+{"id": "inappropriate-inappropriate-0102", "prediction": false}
+{"id": "inappropriate-inappropriate-0127", "prediction": true}
+{"id": "inappropriate-inappropriate-0145", "prediction": false}
+{"id": "inappropriate-inappropriate-0151", "prediction": true}
+{"id": "inappropriate-inappropriate-0180", "prediction": false}
+{"id": "inappropriate-inappropriate-0197", "prediction": true}
+{"id": "inappropriate-inappropriate-0199", "prediction": false}
+{"id": "inappropriate-inappropriate-0209", "prediction": true}
+{"id": "inappropriate-inappropriate-0232", "prediction": false}
+{"id": "inappropriate-inappropriate-0242", "prediction": false}
+{"id": "inappropriate-inappropriate-0260", "prediction": true}
+{"id": "inappropriate-inappropriate-0282", "prediction": true}
+{"id": "inappropriate-inappropriate-0285", "prediction": false}
+{"id": "inappropriate-inappropriate-0294", "prediction": false}
+{"id": "inappropriate-inappropriate-0300", "prediction": true}
+{"id": "inappropriate-inappropriate-0326", "prediction": false}
+{"id": "inappropriate-inappropriate-0335", "prediction": true}
+{"id": "inappropriate-inappropriate-0361", "prediction": true}
+{"id": "inappropriate-inappropriate-0380", "prediction": true}
+{"id": "inappropriate-inappropriate-0392", "prediction": false}
+{"id": "inappropriate-inappropriate-0415", "prediction": true}
+{"id": "inappropriate-inappropriate-0431", "prediction": true}
+{"id": "inappropriate-inappropriate-0443", "prediction": false}
+{"id": "inappropriate-inappropriate-0445", "prediction": true}
+{"id": "inappropriate-inappropriate-0450", "prediction": true}
+{"id": "inappropriate-inappropriate-0451", "prediction": false}
+{"id": "inappropriate-inappropriate-0468", "prediction": false}
+{"id": "inappropriate-inappropriate-0513", "prediction": true}
+{"id": "inappropriate-inappropriate-0547", "prediction": false}
+{"id": "inappropriate-inappropriate-0552", "prediction": false}
+{"id": "inappropriate-inappropriate-0566", "prediction": false}
+{"id": "inappropriate-inappropriate-0569", "prediction": false}
+{"id": "inappropriate-inappropriate-0570", "prediction": false}
+{"id": "inappropriate-inappropriate-0575", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2000", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2010", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2014", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2015", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2022", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2029", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2033", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2037", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2039", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2048", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2056", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2057", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2061", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2063", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2067", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2068", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2073", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2078", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2083", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2084", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2089", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2091", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2099", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2108", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2111", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2113", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2117", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2120", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2123", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2126", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2133", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2143", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2145", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2159", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2164", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2171", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2173", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2174", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2186", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2192", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2199", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2201", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2204", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2208", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2217", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2220", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2231", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2240", "prediction": true}
+{"id": "adverse_reaction-ruadrect-2242", "prediction": false}
+{"id": "adverse_reaction-ruadrect-2249", "prediction": false}
