@@ -1,0 +1,735 @@
+{"id": "sentiment3-rureviews-0076", "prediction": "positive"}
+{"id": "intensity4-brighter_intensity-1061", "prediction": "2"}
+{"id": "topics6-headline-0022", "prediction": "\u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0430"}
+{"id": "grnti28-grnti-0099", "prediction": "\u041f\u0438\u0449\u0435\u0432\u0430\u044f \u043f\u0440\u043e\u043c\u044b\u0448\u043b\u0435\u043d\u043d\u043e\u0441\u0442\u044c"}
+{"id": "emotion_choice-cedr-0019", "prediction": "\u043d\u0435\u0442 \u044d\u043c\u043e\u0446\u0438\u0438"}
+{"id": "domain18-massive_scenario-0082", "prediction": "news"}
+{"id": "oecd29-oecd-0104", "prediction": "\u0412\u0435\u0442\u0435\u0440\u0438\u043d\u0430\u0440\u043d\u044b\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "inappropriate-inappropriate-0415", "prediction": "true"}
+{"id": "topics6-headline-0062", "prediction": "\u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0430"}
+{"id": "entity_sentiment-rusentne-2014", "prediction": "\u041f\u043e\u043b\u043e\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "oecd29-oecd-0115", "prediction": "\u0422\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u0438 \u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u043e\u0432"}
+{"id": "domain18-massive_scenario-0056", "prediction": "calendar"}
+{"id": "entity_sentiment-rusentne-2073", "prediction": "\u041f\u043e\u043b\u043e\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "topics6-headline-0007", "prediction": "\u044d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430"}
+{"id": "emotion_choice-cedr-0000", "prediction": "\u0433\u0440\u0443\u0441\u0442\u044c"}
+{"id": "sentiment_film3-kinopoisk-0026", "prediction": "Neutral"}
+{"id": "toxicity-textdetox-0029", "prediction": "false"}
+{"id": "sentiment_film3-kinopoisk-0071", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0115", "prediction": "Good"}
+{"id": "grnti28-grnti-0025", "prediction": "\u0413\u043e\u0441\u0443\u0434\u0430\u0440\u0441\u0442\u0432\u043e \u0438 \u043f\u0440\u0430\u0432\u043e. \u042e\u0440\u0438\u0434\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "entity_sentiment-rusentne-2161", "prediction": "\u041e\u0442\u0440\u0438\u0446\u0430\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "oecd29-oecd-0076", "prediction": "\u0416\u0438\u0432\u043e\u0442\u043d\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u043e \u0438 \u043c\u043e\u043b\u043e\u0447\u043d\u043e\u0435 \u0434\u0435\u043b\u043e"}
+{"id": "intents60-massive_intent-0080", "prediction": "music_dislikeness"}
+{"id": "entity_sentiment-rusentne-2046", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "grnti28-grnti-0060", "prediction": "\u0411\u0438\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "entity_sentiment-rusentne-2005", "prediction": "\u041f\u043e\u043b\u043e\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "intensity4-brighter_intensity-1047", "prediction": "0"}
+{"id": "sentiment_film3-kinopoisk-0014", "prediction": "Bad"}
+{"id": "domain18-massive_scenario-0066", "prediction": "alarm"}
+{"id": "domain18-massive_scenario-0031", "prediction": "social"}
+{"id": "emotion_choice-cedr-0013", "prediction": "\u0437\u043b\u043e\u0441\u0442\u044c"}
+{"id": "oecd29-oecd-0093", "prediction": "\u041f\u043e\u043b\u0438\u0442\u043e\u043b\u043e\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "domain18-massive_scenario-0081", "prediction": "music"}
+{"id": "domain18-massive_scenario-0102", "prediction": "lists"}
+{"id": "grnti28-grnti-0061", "prediction": "\u0424\u0438\u0437\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0430 \u0438 \u0441\u043f\u043e\u0440\u0442"}
+{"id": "entity_sentiment-rusentne-2152", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "sentiment3-rureviews-0053", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0008", "prediction": "positive"}
+{"id": "inappropriate-inappropriate-0443", "prediction": "false"}
+{"id": "emotion_choice-cedr-0122", "prediction": "\u043d\u0435\u0442 \u044d\u043c\u043e\u0446\u0438\u0438"}
+{"id": "sentiment3-rureviews-0067", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0003", "prediction": "negative"}
+{"id": "emotion_choice-cedr-0036", "prediction": "\u0441\u0442\u0440\u0430\u0445"}
+{"id": "grnti28-grnti-0055", "prediction": "\u042f\u0437\u044b\u043a\u043e\u0437\u043d\u0430\u043d\u0438\u0435"}
+{"id": "entity_sentiment-rusentne-2078", "prediction": "\u041f\u043e\u043b\u043e\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "relevance_list-miracl-0138", "prediction": "1"}
+{"id": "domain18-massive_scenario-0080", "prediction": "recommendation"}
+{"id": "grnti28-grnti-0100", "prediction": "\u041c\u0430\u0442\u0435\u043c\u0430\u0442\u0438\u043a\u0430"}
+{"id": "toxicity-textdetox-0086", "prediction": "true"}
+{"id": "sentiment3-rureviews-0097", "prediction": "neutral"}
+{"id": "entity_sentiment-rusentne-2160", "prediction": "\u041f\u043e\u043b\u043e\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "relevance_list-miracl-0022", "prediction": "3"}
+{"id": "inappropriate-inappropriate-0197", "prediction": "false"}
+{"id": "toxicity-textdetox-0075", "prediction": "false"}
+{"id": "sentiment3-rureviews-0061", "prediction": "neutral"}
+{"id": "topics6-headline-0026", "prediction": "\u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0430"}
+{"id": "intents60-massive_intent-0091", "prediction": "audio_volume_mute"}
+{"id": "sentiment3-rureviews-0116", "prediction": "positive"}
+{"id": "intensity4-brighter_intensity-1019", "prediction": "2"}
+{"id": "toxicity-textdetox-0041", "prediction": "false"}
+{"id": "domain18-massive_scenario-0118", "prediction": "play"}
+{"id": "oecd29-oecd-0092", "prediction": "\u0421\u043e\u0446\u0438\u043e\u043b\u043e\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "entity_sentiment-rusentne-2030", "prediction": "\u041f\u043e\u043b\u043e\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "grnti28-grnti-0024", "prediction": "\u041f\u043e\u043b\u0438\u0442\u0438\u043a\u0430 \u0438 \u043f\u043e\u043b\u0438\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "topics6-headline-0073", "prediction": "\u043f\u0440\u043e\u0438\u0441\u0448\u0435\u0441\u0442\u0432\u0438\u044f"}
+{"id": "adverse_reaction-ruadrect-2204", "prediction": "true"}
+{"id": "inappropriate-inappropriate-0232", "prediction": "false"}
+{"id": "intensity4-brighter_intensity-1056", "prediction": "0"}
+{"id": "relevance_list-miracl-0027", "prediction": "3"}
+{"id": "relevance_list-miracl-0108", "prediction": "2"}
+{"id": "intents60-massive_intent-0056", "prediction": "alarm_set"}
+{"id": "task_type35-pollux_instructions-0011", "prediction": "\u041b\u043e\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0437\u0430\u0434\u0430\u0447\u0438"}
+{"id": "adverse_reaction-ruadrect-2113", "prediction": "true"}
+{"id": "grnti28-grnti-0109", "prediction": "\u0421\u0442\u0440\u043e\u0438\u0442\u0435\u043b\u044c\u0441\u0442\u0432\u043e. \u0410\u0440\u0445\u0438\u0442\u0435\u043a\u0442\u0443\u0440\u0430"}
+{"id": "toxicity-textdetox-0007", "prediction": "true"}
+{"id": "oecd29-oecd-0024", "prediction": "\u041d\u0430\u0443\u043a\u0438 \u043e \u0437\u0434\u043e\u0440\u043e\u0432\u044c\u0435"}
+{"id": "topics6-headline-0031", "prediction": "\u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0430"}
+{"id": "grnti28-grnti-0062", "prediction": "\u0413\u0435\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "sentiment_film3-kinopoisk-0068", "prediction": "Good"}
+{"id": "intents60-massive_intent-0013", "prediction": "iot_cleaning"}
+{"id": "oecd29-oecd-0049", "prediction": "\u042d\u043d\u0435\u0440\u0433\u0435\u0442\u0438\u043a\u0430 \u0438 \u0440\u0430\u0446\u0438\u043e\u043d\u0430\u043b\u044c\u043d\u043e\u0435 \u043f\u0440\u0438\u0440\u043e\u0434\u043e\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435"}
+{"id": "grnti28-grnti-0052", "prediction": "\u0424\u0438\u0437\u0438\u043a\u0430"}
+{"id": "domain18-massive_scenario-0067", "prediction": "lists"}
+{"id": "domain18-massive_scenario-0079", "prediction": "music"}
+{"id": "sentiment3-rureviews-0060", "prediction": "positive"}
+{"id": "grnti28-grnti-0059", "prediction": "\u0420\u0430\u0441\u0442\u0435\u043d\u0438\u0435\u0432\u043e\u0434\u0441\u0442\u0432\u043e"}
+{"id": "adverse_reaction-ruadrect-2078", "prediction": "false"}
+{"id": "emotion_choice-cedr-0133", "prediction": "\u0441\u0442\u0440\u0430\u0445"}
+{"id": "oecd29-oecd-0106", "prediction": "\u0411\u0438\u043e\u043b\u043e\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "sentiment3-rureviews-0041", "prediction": "negative"}
+{"id": "adverse_reaction-ruadrect-2208", "prediction": "false"}
+{"id": "sentiment_film3-kinopoisk-0021", "prediction": "Bad"}
+{"id": "domain18-massive_scenario-0130", "prediction": "datetime"}
+{"id": "intensity4-brighter_intensity-1033", "prediction": "3"}
+{"id": "entity_sentiment-rusentne-2058", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "intents60-massive_intent-0039", "prediction": "play_podcasts"}
+{"id": "task_type35-pollux_instructions-0024", "prediction": "\u041f\u0440\u0438\u0434\u0443\u043c\u0430\u0442\u044c \u0432\u043e\u043f\u0440\u043e\u0441 \u043a \u0442\u0435\u043a\u0441\u0442\u0443"}
+{"id": "toxicity-textdetox-0014", "prediction": "true"}
+{"id": "intensity4-brighter_intensity-1085", "prediction": "2"}
+{"id": "relevance_list-miracl-0119", "prediction": "1"}
+{"id": "intents60-massive_intent-0094", "prediction": "calendar_set"}
+{"id": "topics6-headline-0032", "prediction": "\u0441\u043f\u043e\u0440\u0442"}
+{"id": "intents60-massive_intent-0005", "prediction": "iot_hue_lightoff"}
+{"id": "entity_sentiment-rusentne-2032", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "inappropriate-inappropriate-0082", "prediction": "true"}
+{"id": "entity_sentiment-rusentne-2026", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "sentiment_film3-kinopoisk-0089", "prediction": "Bad"}
+{"id": "adverse_reaction-ruadrect-2015", "prediction": "true"}
+{"id": "sentiment_film3-kinopoisk-0004", "prediction": "Good"}
+{"id": "intensity4-brighter_intensity-1023", "prediction": "1"}
+{"id": "grnti28-grnti-0105", "prediction": "\u041d\u0430\u0440\u043e\u0434\u043d\u043e\u0435 \u043e\u0431\u0440\u0430\u0437\u043e\u0432\u0430\u043d\u0438\u0435. \u041f\u0435\u0434\u0430\u0433\u043e\u0433\u0438\u043a\u0430"}
+{"id": "inappropriate-inappropriate-0260", "prediction": "false"}
+{"id": "adverse_reaction-ruadrect-2242", "prediction": "false"}
+{"id": "grnti28-grnti-0058", "prediction": "\u0411\u0438\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "entity_sentiment-rusentne-2036", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "intents60-massive_intent-0021", "prediction": "audio_volume_down"}
+{"id": "intensity4-brighter_intensity-1037", "prediction": "1"}
+{"id": "grnti28-grnti-0045", "prediction": "\u0413\u043e\u0440\u043d\u043e\u0435 \u0434\u0435\u043b\u043e"}
+{"id": "adverse_reaction-ruadrect-2249", "prediction": "false"}
+{"id": "entity_sentiment-rusentne-2021", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "intensity4-brighter_intensity-1049", "prediction": "1"}
+{"id": "adverse_reaction-ruadrect-2220", "prediction": "false"}
+{"id": "oecd29-oecd-0058", "prediction": "\u041c\u0430\u0442\u0435\u043c\u0430\u0442\u0438\u043a\u0430"}
+{"id": "topics6-headline-0029", "prediction": "\u043f\u0440\u043e\u0438\u0441\u0448\u0435\u0441\u0442\u0432\u0438\u044f"}
+{"id": "relevance_list-miracl-0015", "prediction": "1"}
+{"id": "intensity4-brighter_intensity-1005", "prediction": "3"}
+{"id": "grnti28-grnti-0085", "prediction": "\u0413\u043e\u0441\u0443\u0434\u0430\u0440\u0441\u0442\u0432\u043e \u0438 \u043f\u0440\u0430\u0432\u043e. \u042e\u0440\u0438\u0434\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "sentiment3-rureviews-0037", "prediction": "negative"}
+{"id": "sentiment_film3-kinopoisk-0107", "prediction": "Neutral"}
+{"id": "sentiment3-rureviews-0011", "prediction": "positive"}
+{"id": "task_type35-pollux_instructions-0012", "prediction": "\u041d\u0430\u043f\u0438\u0441\u0430\u0442\u044c \u0438\u043d\u0441\u0442\u0440\u0443\u043a\u0446\u0438\u044e"}
+{"id": "relevance_list-miracl-0131", "prediction": "4"}
+{"id": "adverse_reaction-ruadrect-2192", "prediction": "true"}
+{"id": "intensity4-brighter_intensity-1003", "prediction": "3"}
+{"id": "intensity4-brighter_intensity-1082", "prediction": "2"}
+{"id": "sentiment_film3-kinopoisk-0045", "prediction": "Good"}
+{"id": "toxicity-textdetox-0020", "prediction": "true"}
+{"id": "relevance_list-miracl-0101", "prediction": "1"}
+{"id": "intensity4-brighter_intensity-1081", "prediction": "3"}
+{"id": "intents60-massive_intent-0081", "prediction": "social_query"}
+{"id": "task_type35-pollux_instructions-0033", "prediction": "\u0422\u0432\u043e\u0440\u0447\u0435\u0441\u043a\u0438\u0439 \u0431\u0440\u0435\u0439\u043d\u0448\u0442\u043e\u0440\u043c\u0438\u043d\u0433"}
+{"id": "topics6-headline-0147", "prediction": "\u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0430"}
+{"id": "relevance_list-miracl-0112", "prediction": "4"}
+{"id": "intensity4-brighter_intensity-1020", "prediction": "0"}
+{"id": "domain18-massive_scenario-0064", "prediction": "general"}
+{"id": "task_type35-pollux_instructions-0037", "prediction": "\u0412\u044b\u0434\u0435\u043b\u0438\u0442\u044c \u0438\u0437 \u0442\u0435\u043a\u0441\u0442\u0430"}
+{"id": "intents60-massive_intent-0028", "prediction": "cooking_recipe"}
+{"id": "emotion_choice-cedr-0101", "prediction": "\u0433\u0440\u0443\u0441\u0442\u044c"}
+{"id": "toxicity-textdetox-0156", "prediction": "true"}
+{"id": "grnti28-grnti-0023", "prediction": "\u0421\u043e\u0446\u0438\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "topics6-headline-0102", "prediction": "\u0441\u043f\u043e\u0440\u0442"}
+{"id": "grnti28-grnti-0050", "prediction": "\u0422\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442"}
+{"id": "inappropriate-inappropriate-0569", "prediction": "false"}
+{"id": "entity_sentiment-rusentne-2075", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "entity_sentiment-rusentne-2157", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "relevance_list-miracl-0007", "prediction": "3"}
+{"id": "relevance_list-miracl-0001", "prediction": "2"}
+{"id": "sentiment3-rureviews-0042", "prediction": "negative"}
+{"id": "adverse_reaction-ruadrect-2133", "prediction": "false"}
+{"id": "emotion_choice-cedr-0048", "prediction": "\u0443\u0434\u0438\u0432\u043b\u0435\u043d\u0438\u0435"}
+{"id": "relevance_list-miracl-0106", "prediction": "4"}
+{"id": "adverse_reaction-ruadrect-2240", "prediction": "true"}
+{"id": "toxicity-textdetox-0090", "prediction": "true"}
+{"id": "task_type35-pollux_instructions-0018", "prediction": "\u041e\u0431\u0449\u0438\u0439 \u0431\u0440\u0435\u0439\u043d\u0448\u0442\u043e\u0440\u043c\u0438\u043d\u0433"}
+{"id": "intents60-massive_intent-0025", "prediction": "takeaway_query"}
+{"id": "task_type35-pollux_instructions-0031", "prediction": "\u0421\u0442\u0430\u0439\u043b-\u0442\u0440\u0430\u043d\u0441\u0444\u0435\u0440"}
+{"id": "sentiment_film3-kinopoisk-0019", "prediction": "Neutral"}
+{"id": "emotion_choice-cedr-0028", "prediction": "\u0440\u0430\u0434\u043e\u0441\u0442\u044c"}
+{"id": "entity_sentiment-rusentne-2089", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "relevance_list-miracl-0109", "prediction": "3"}
+{"id": "adverse_reaction-ruadrect-2099", "prediction": "true"}
+{"id": "sentiment_film3-kinopoisk-0110", "prediction": "Bad"}
+{"id": "intents60-massive_intent-0010", "prediction": "qa_definition"}
+{"id": "oecd29-oecd-0037", "prediction": "\u041f\u0440\u043e\u0447\u0438\u0435 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u0438"}
+{"id": "intensity4-brighter_intensity-1013", "prediction": "1"}
+{"id": "grnti28-grnti-0057", "prediction": "\u041a\u0443\u043b\u044c\u0442\u0443\u0440\u0430. \u041a\u0443\u043b\u044c\u0442\u0443\u0440\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "entity_sentiment-rusentne-2006", "prediction": "\u041e\u0442\u0440\u0438\u0446\u0430\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "toxicity-textdetox-0010", "prediction": "true"}
+{"id": "adverse_reaction-ruadrect-2117", "prediction": "false"}
+{"id": "adverse_reaction-ruadrect-2022", "prediction": "true"}
+{"id": "domain18-massive_scenario-0026", "prediction": "audio"}
+{"id": "adverse_reaction-ruadrect-2000", "prediction": "false"}
+{"id": "adverse_reaction-ruadrect-2145", "prediction": "false"}
+{"id": "adverse_reaction-ruadrect-2120", "prediction": "true"}
+{"id": "adverse_reaction-ruadrect-2048", "prediction": "false"}
+{"id": "sentiment3-rureviews-0017", "prediction": "negative"}
+{"id": "topics6-headline-0069", "prediction": "\u043d\u0430\u0443\u043a\u0430"}
+{"id": "topics6-headline-0116", "prediction": "\u043f\u0440\u043e\u0438\u0441\u0448\u0435\u0441\u0442\u0432\u0438\u044f"}
+{"id": "intents60-massive_intent-0040", "prediction": "music_likeness"}
+{"id": "intensity4-brighter_intensity-1107", "prediction": "3"}
+{"id": "toxicity-textdetox-0011", "prediction": "false"}
+{"id": "toxicity-textdetox-0032", "prediction": "true"}
+{"id": "relevance_list-miracl-0105", "prediction": "2"}
+{"id": "emotion_choice-cedr-0030", "prediction": "\u0440\u0430\u0434\u043e\u0441\u0442\u044c"}
+{"id": "task_type35-pollux_instructions-0044", "prediction": "\u0418\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0439 \u043f\u043e\u0438\u0441\u043a"}
+{"id": "relevance_list-miracl-0024", "prediction": "5"}
+{"id": "grnti28-grnti-0106", "prediction": "\u0424\u0438\u0437\u0438\u043a\u0430"}
+{"id": "grnti28-grnti-0040", "prediction": "\u042d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430 \u0438 \u044d\u043a\u043e\u043d\u043e\u043c\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "sentiment3-rureviews-0070", "prediction": "positive"}
+{"id": "relevance_list-miracl-0033", "prediction": "4"}
+{"id": "toxicity-textdetox-0102", "prediction": "false"}
+{"id": "intensity4-brighter_intensity-1017", "prediction": "3"}
+{"id": "sentiment3-rureviews-0030", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0004", "prediction": "negative"}
+{"id": "inappropriate-inappropriate-0431", "prediction": "false"}
+{"id": "task_type35-pollux_instructions-0009", "prediction": "\u0418\u043d\u0442\u0435\u0440\u043f\u0440\u0435\u0442\u0430\u0446\u0438\u044f \u0442\u0435\u043a\u0441\u0442\u0430 (\u0441\u0443\u0431\u044a\u0435\u043a\u0442\u0438\u0432\u043d\u0430\u044f \u043e\u0446\u0435\u043d\u043a\u0430)"}
+{"id": "grnti28-grnti-0048", "prediction": "\u0421\u043e\u0446\u0438\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "sentiment3-rureviews-0050", "prediction": "positive"}
+{"id": "grnti28-grnti-0022", "prediction": "\u041c\u0430\u0442\u0435\u043c\u0430\u0442\u0438\u043a\u0430"}
+{"id": "sentiment3-rureviews-0072", "prediction": "negative"}
+{"id": "adverse_reaction-ruadrect-2068", "prediction": "false"}
+{"id": "domain18-massive_scenario-0087", "prediction": "datetime"}
+{"id": "emotion_choice-cedr-0121", "prediction": "\u043d\u0435\u0442 \u044d\u043c\u043e\u0446\u0438\u0438"}
+{"id": "adverse_reaction-ruadrect-2057", "prediction": "true"}
+{"id": "sentiment3-rureviews-0020", "prediction": "neutral"}
+{"id": "toxicity-textdetox-0085", "prediction": "true"}
+{"id": "relevance_list-miracl-0043", "prediction": "4"}
+{"id": "intents60-massive_intent-0047", "prediction": "iot_hue_lightdim"}
+{"id": "domain18-massive_scenario-0109", "prediction": "iot"}
+{"id": "adverse_reaction-ruadrect-2201", "prediction": "false"}
+{"id": "sentiment_film3-kinopoisk-0055", "prediction": "Bad"}
+{"id": "grnti28-grnti-0091", "prediction": "\u041c\u0430\u0448\u0438\u043d\u043e\u0441\u0442\u0440\u043e\u0435\u043d\u0438\u0435"}
+{"id": "entity_sentiment-rusentne-2010", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "relevance_list-miracl-0044", "prediction": "5"}
+{"id": "relevance_list-miracl-0110", "prediction": "1"}
+{"id": "sentiment3-rureviews-0071", "prediction": "negative"}
+{"id": "entity_sentiment-rusentne-2034", "prediction": "\u041f\u043e\u043b\u043e\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "relevance_list-miracl-0046", "prediction": "2"}
+{"id": "sentiment3-rureviews-0108", "prediction": "positive"}
+{"id": "sentiment_film3-kinopoisk-0023", "prediction": "Good"}
+{"id": "grnti28-grnti-0081", "prediction": "\u0422\u0440\u0430\u043d\u0441\u043f\u043e\u0440\u0442"}
+{"id": "task_type35-pollux_instructions-0002", "prediction": "\u0412\u044b\u0434\u0435\u043b\u0438\u0442\u044c \u0438\u0437 \u0442\u0435\u043a\u0441\u0442\u0430"}
+{"id": "emotion_choice-cedr-0138", "prediction": "\u0441\u0442\u0440\u0430\u0445"}
+{"id": "inappropriate-inappropriate-0285", "prediction": "false"}
+{"id": "sentiment_film3-kinopoisk-0117", "prediction": "Bad"}
+{"id": "adverse_reaction-ruadrect-2063", "prediction": "false"}
+{"id": "intensity4-brighter_intensity-1104", "prediction": "0"}
+{"id": "oecd29-oecd-0042", "prediction": "\u0424\u0438\u043b\u043e\u0441\u043e\u0444\u0438\u044f, \u044d\u0442\u0438\u043a\u0430, \u0440\u0435\u043b\u0438\u0433\u0438\u043e\u0432\u0435\u0434\u0435\u043d\u0438\u0435"}
+{"id": "grnti28-grnti-0014", "prediction": "\u041a\u0443\u043b\u044c\u0442\u0443\u0440\u0430. \u041a\u0443\u043b\u044c\u0442\u0443\u0440\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "domain18-massive_scenario-0119", "prediction": "social"}
+{"id": "relevance_list-miracl-0040", "prediction": "1"}
+{"id": "entity_sentiment-rusentne-2061", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "topics6-headline-0042", "prediction": "\u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0430"}
+{"id": "topics6-headline-0058", "prediction": "\u0441\u043f\u043e\u0440\u0442"}
+{"id": "emotion_choice-cedr-0134", "prediction": "\u0441\u0442\u0440\u0430\u0445"}
+{"id": "sentiment3-rureviews-0021", "prediction": "neutral"}
+{"id": "entity_sentiment-rusentne-2048", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "topics6-headline-0001", "prediction": "\u043f\u0440\u043e\u0438\u0441\u0448\u0435\u0441\u0442\u0432\u0438\u044f"}
+{"id": "entity_sentiment-rusentne-2000", "prediction": "\u041e\u0442\u0440\u0438\u0446\u0430\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "domain18-massive_scenario-0074", "prediction": "alarm"}
+{"id": "domain18-massive_scenario-0133", "prediction": "qa"}
+{"id": "oecd29-oecd-0108", "prediction": "\u042f\u0437\u044b\u043a\u043e\u0437\u043d\u0430\u043d\u0438\u0435 \u0438 \u043b\u0438\u0442\u0435\u0440\u0430\u0442\u0443\u0440\u0430"}
+{"id": "relevance_list-miracl-0002", "prediction": "3"}
+{"id": "oecd29-oecd-0007", "prediction": "\u0424\u0438\u0437\u0438\u043a\u0430 \u0438 \u0430\u0441\u0442\u0440\u043e\u043d\u043e\u043c\u0438\u044f"}
+{"id": "sentiment3-rureviews-0057", "prediction": "positive"}
+{"id": "intents60-massive_intent-0072", "prediction": "takeaway_order"}
+{"id": "intensity4-brighter_intensity-1088", "prediction": "3"}
+{"id": "intensity4-brighter_intensity-1071", "prediction": "3"}
+{"id": "adverse_reaction-ruadrect-2029", "prediction": "true"}
+{"id": "task_type35-pollux_instructions-0208", "prediction": "\u0421\u043e\u0441\u0442\u0430\u0432\u0438\u0442\u044c \u043f\u043b\u0430\u043d \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0439"}
+{"id": "oecd29-oecd-0102", "prediction": "\u0411\u0438\u043e\u043b\u043e\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "topics6-headline-0089", "prediction": "\u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0430"}
+{"id": "entity_sentiment-rusentne-2135", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "toxicity-textdetox-0033", "prediction": "false"}
+{"id": "intensity4-brighter_intensity-1108", "prediction": "2"}
+{"id": "intents60-massive_intent-0051", "prediction": "recommendation_locations"}
+{"id": "sentiment_film3-kinopoisk-0069", "prediction": "Good"}
+{"id": "relevance_list-miracl-0025", "prediction": "1"}
+{"id": "sentiment_film3-kinopoisk-0002", "prediction": "Bad"}
+{"id": "intents60-massive_intent-0109", "prediction": "audio_volume_up"}
+{"id": "entity_sentiment-rusentne-2140", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "emotion_choice-cedr-0104", "prediction": "\u0433\u0440\u0443\u0441\u0442\u044c"}
+{"id": "oecd29-oecd-0071", "prediction": "\u0421\u0435\u043b\u044c\u0441\u043a\u043e\u0435 \u0445\u043e\u0437\u044f\u0439\u0441\u0442\u0432\u043e, \u043b\u0435\u0441\u043d\u043e\u0435 \u0445\u043e\u0437\u044f\u0439\u0441\u0442\u0432\u043e, \u0440\u044b\u0431\u043d\u043e\u0435 \u0445\u043e\u0437\u044f\u0439\u0441\u0442\u0432\u043e"}
+{"id": "topics6-headline-0096", "prediction": "\u044d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430"}
+{"id": "emotion_choice-cedr-0042", "prediction": "\u0443\u0434\u0438\u0432\u043b\u0435\u043d\u0438\u0435"}
+{"id": "domain18-massive_scenario-0137", "prediction": "email"}
+{"id": "intents60-massive_intent-0101", "prediction": "calendar_remove"}
+{"id": "intents60-massive_intent-0014", "prediction": "email_addcontact"}
+{"id": "emotion_choice-cedr-0016", "prediction": "\u0437\u043b\u043e\u0441\u0442\u044c"}
+{"id": "entity_sentiment-rusentne-2164", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "entity_sentiment-rusentne-2139", "prediction": "\u041f\u043e\u043b\u043e\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "sentiment3-rureviews-0096", "prediction": "negative"}
+{"id": "emotion_choice-cedr-0002", "prediction": "\u0433\u0440\u0443\u0441\u0442\u044c"}
+{"id": "relevance_list-miracl-0117", "prediction": "2"}
+{"id": "grnti28-grnti-0088", "prediction": "\u0411\u0438\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "relevance_list-miracl-0113", "prediction": "4"}
+{"id": "toxicity-textdetox-0140", "prediction": "false"}
+{"id": "emotion_choice-cedr-0023", "prediction": "\u043d\u0435\u0442 \u044d\u043c\u043e\u0446\u0438\u0438"}
+{"id": "intents60-massive_intent-0036", "prediction": "iot_hue_lightchange"}
+{"id": "inappropriate-inappropriate-0361", "prediction": "true"}
+{"id": "relevance_list-miracl-0031", "prediction": "2"}
+{"id": "domain18-massive_scenario-0136", "prediction": "calendar"}
+{"id": "oecd29-oecd-0072", "prediction": "\u041d\u0430\u0443\u043a\u0438 \u043e\u0431 \u043e\u0431\u0440\u0430\u0437\u043e\u0432\u0430\u043d\u0438\u0438"}
+{"id": "inappropriate-inappropriate-0242", "prediction": "false"}
+{"id": "topics6-headline-0146", "prediction": "\u043d\u0430\u0443\u043a\u0430"}
+{"id": "grnti28-grnti-0107", "prediction": "\u041c\u0435\u0434\u0438\u0446\u0438\u043d\u0430 \u0438 \u0437\u0434\u0440\u0430\u0432\u043e\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u0435"}
+{"id": "grnti28-grnti-0005", "prediction": "\u041b\u0438\u0442\u0435\u0440\u0430\u0442\u0443\u0440\u0430. \u041b\u0438\u0442\u0435\u0440\u0430\u0442\u0443\u0440\u043e\u0432\u0435\u0434\u0435\u043d\u0438\u0435. \u0423\u0441\u0442\u043d\u043e\u0435 \u043d\u0430\u0440\u043e\u0434\u043d\u043e\u0435 \u0442\u0432\u043e\u0440\u0447\u0435\u0441\u0442\u0432\u043e"}
+{"id": "emotion_choice-cedr-0137", "prediction": "\u0441\u0442\u0440\u0430\u0445"}
+{"id": "inappropriate-inappropriate-0102", "prediction": "false"}
+{"id": "relevance_list-miracl-0128", "prediction": "3"}
+{"id": "topics6-headline-0082", "prediction": "\u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0430"}
+{"id": "entity_sentiment-rusentne-2076", "prediction": "\u041e\u0442\u0440\u0438\u0446\u0430\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "oecd29-oecd-0045", "prediction": "\u041f\u043e\u043b\u0438\u0442\u043e\u043b\u043e\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "intents60-massive_intent-0006", "prediction": "alarm_query"}
+{"id": "grnti28-grnti-0087", "prediction": "\u041a\u0443\u043b\u044c\u0442\u0443\u0440\u0430. \u041a\u0443\u043b\u044c\u0442\u0443\u0440\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "domain18-massive_scenario-0053", "prediction": "cooking"}
+{"id": "oecd29-oecd-0013", "prediction": "\u041c\u0430\u0442\u0435\u043c\u0430\u0442\u0438\u043a\u0430"}
+{"id": "adverse_reaction-ruadrect-2033", "prediction": "true"}
+{"id": "inappropriate-inappropriate-0552", "prediction": "false"}
+{"id": "toxicity-textdetox-0095", "prediction": "false"}
+{"id": "intents60-massive_intent-0071", "prediction": "datetime_query"}
+{"id": "relevance_list-miracl-0037", "prediction": "3"}
+{"id": "topics6-headline-0079", "prediction": "\u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0430"}
+{"id": "relevance_list-miracl-0011", "prediction": "2"}
+{"id": "inappropriate-inappropriate-0145", "prediction": "false"}
+{"id": "intents60-massive_intent-0008", "prediction": "iot_hue_lightup"}
+{"id": "relevance_list-miracl-0018", "prediction": "4"}
+{"id": "adverse_reaction-ruadrect-2186", "prediction": "false"}
+{"id": "sentiment_film3-kinopoisk-0072", "prediction": "Neutral"}
+{"id": "grnti28-grnti-0047", "prediction": "\u0413\u0435\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "grnti28-grnti-0103", "prediction": "\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u043a\u0430. \u0412\u044b\u0447\u0438\u0441\u043b\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f \u0442\u0435\u0445\u043d\u0438\u043a\u0430"}
+{"id": "sentiment3-rureviews-0033", "prediction": "positive"}
+{"id": "sentiment3-rureviews-0013", "prediction": "negative"}
+{"id": "grnti28-grnti-0012", "prediction": "\u0424\u0438\u043b\u043e\u0441\u043e\u0444\u0438\u044f"}
+{"id": "intensity4-brighter_intensity-1062", "prediction": "0"}
+{"id": "toxicity-textdetox-0013", "prediction": "true"}
+{"id": "oecd29-oecd-0017", "prediction": "\u041f\u0440\u0430\u0432\u043e"}
+{"id": "intensity4-brighter_intensity-1100", "prediction": "2"}
+{"id": "inappropriate-inappropriate-0570", "prediction": "false"}
+{"id": "task_type35-pollux_instructions-0000", "prediction": "\u041b\u043e\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0437\u0430\u0434\u0430\u0447\u0438"}
+{"id": "inappropriate-inappropriate-0180", "prediction": "false"}
+{"id": "emotion_choice-cedr-0007", "prediction": "\u0433\u0440\u0443\u0441\u0442\u044c"}
+{"id": "adverse_reaction-ruadrect-2067", "prediction": "true"}
+{"id": "emotion_choice-cedr-0112", "prediction": "\u0443\u0434\u0438\u0432\u043b\u0435\u043d\u0438\u0435"}
+{"id": "emotion_choice-cedr-0143", "prediction": "\u0443\u0434\u0438\u0432\u043b\u0435\u043d\u0438\u0435"}
+{"id": "sentiment3-rureviews-0064", "prediction": "neutral"}
+{"id": "relevance_list-miracl-0010", "prediction": "1"}
+{"id": "relevance_list-miracl-0132", "prediction": "1"}
+{"id": "task_type35-pollux_instructions-0043", "prediction": "\u0418\u0437\u043c\u0435\u043d\u0438\u0442\u044c \u043a\u043e\u0434"}
+{"id": "emotion_choice-cedr-0118", "prediction": "\u043d\u0435\u0442 \u044d\u043c\u043e\u0446\u0438\u0438"}
+{"id": "emotion_choice-cedr-0027", "prediction": "\u0440\u0430\u0434\u043e\u0441\u0442\u044c"}
+{"id": "entity_sentiment-rusentne-2069", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "domain18-massive_scenario-0021", "prediction": "datetime"}
+{"id": "intents60-massive_intent-0075", "prediction": "social_post"}
+{"id": "relevance_list-miracl-0039", "prediction": "5"}
+{"id": "toxicity-textdetox-0105", "prediction": "true"}
+{"id": "inappropriate-inappropriate-0044", "prediction": "true"}
+{"id": "topics6-headline-0117", "prediction": "\u043d\u0430\u0443\u043a\u0430"}
+{"id": "topics6-headline-0101", "prediction": "\u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0430"}
+{"id": "intents60-massive_intent-0115", "prediction": "lists_query"}
+{"id": "emotion_choice-cedr-0128", "prediction": "\u0440\u0430\u0434\u043e\u0441\u0442\u044c"}
+{"id": "grnti28-grnti-0110", "prediction": "\u0418\u0441\u0442\u043e\u0440\u0438\u044f. \u0438\u0441\u0442\u043e\u0440\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "emotion_choice-cedr-0014", "prediction": "\u0437\u043b\u043e\u0441\u0442\u044c"}
+{"id": "toxicity-textdetox-0116", "prediction": "true"}
+{"id": "grnti28-grnti-0111", "prediction": "\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u043a\u0430. \u0412\u044b\u0447\u0438\u0441\u043b\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f \u0442\u0435\u0445\u043d\u0438\u043a\u0430"}
+{"id": "emotion_choice-cedr-0033", "prediction": "\u0440\u0430\u0434\u043e\u0441\u0442\u044c"}
+{"id": "oecd29-oecd-0055", "prediction": "\u042d\u043b\u0435\u043a\u0442\u0440\u043e\u0442\u0435\u0445\u043d\u0438\u043a\u0430, \u044d\u043b\u0435\u043a\u0442\u0440\u043e\u043d\u043d\u0430\u044f \u0442\u0435\u0445\u043d\u0438\u043a\u0430, \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0435 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u0438"}
+{"id": "inappropriate-inappropriate-0127", "prediction": "false"}
+{"id": "relevance_list-miracl-0021", "prediction": "2"}
+{"id": "task_type35-pollux_instructions-0211", "prediction": "\u0423\u0433\u0430\u0434\u0430\u0442\u044c \u043e\u0431\u044a\u0435\u043a\u0442 \u043f\u043e \u043e\u043f\u0438\u0441\u0430\u043d\u0438\u044e"}
+{"id": "toxicity-textdetox-0055", "prediction": "false"}
+{"id": "relevance_list-miracl-0134", "prediction": "4"}
+{"id": "oecd29-oecd-0082", "prediction": "\u041f\u0441\u0438\u0445\u043e\u043b\u043e\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "entity_sentiment-rusentne-2018", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "grnti28-grnti-0083", "prediction": "\u041b\u0438\u0442\u0435\u0440\u0430\u0442\u0443\u0440\u0430. \u041b\u0438\u0442\u0435\u0440\u0430\u0442\u0443\u0440\u043e\u0432\u0435\u0434\u0435\u043d\u0438\u0435. \u0423\u0441\u0442\u043d\u043e\u0435 \u043d\u0430\u0440\u043e\u0434\u043d\u043e\u0435 \u0442\u0432\u043e\u0440\u0447\u0435\u0441\u0442\u0432\u043e"}
+{"id": "entity_sentiment-rusentne-2022", "prediction": "\u041f\u043e\u043b\u043e\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "intents60-massive_intent-0066", "prediction": "email_querycontact"}
+{"id": "sentiment_film3-kinopoisk-0099", "prediction": "Good"}
+{"id": "intensity4-brighter_intensity-1111", "prediction": "0"}
+{"id": "sentiment_film3-kinopoisk-0040", "prediction": "Neutral"}
+{"id": "adverse_reaction-ruadrect-2123", "prediction": "false"}
+{"id": "intents60-massive_intent-0024", "prediction": "play_audiobook"}
+{"id": "oecd29-oecd-0035", "prediction": "\u0421\u0442\u0440\u043e\u0438\u0442\u0435\u043b\u044c\u0441\u0442\u0432\u043e \u0438 \u0430\u0440\u0445\u0438\u0442\u0435\u043a\u0442\u0443\u0440\u0430"}
+{"id": "emotion_choice-cedr-0111", "prediction": "\u0433\u0440\u0443\u0441\u0442\u044c"}
+{"id": "domain18-massive_scenario-0015", "prediction": "news"}
+{"id": "topics6-headline-0025", "prediction": "\u044d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430"}
+{"id": "sentiment_film3-kinopoisk-0090", "prediction": "Good"}
+{"id": "sentiment3-rureviews-0035", "prediction": "positive"}
+{"id": "sentiment_film3-kinopoisk-0101", "prediction": "Neutral"}
+{"id": "oecd29-oecd-0006", "prediction": "\u0421\u041c\u0418 \u0438 \u043c\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043a\u043e\u043c\u043c\u0443\u043d\u0438\u043a\u0430\u0446\u0438\u0438"}
+{"id": "oecd29-oecd-0094", "prediction": "\u0421\u0442\u0440\u043e\u0438\u0442\u0435\u043b\u044c\u0441\u0442\u0432\u043e \u0438 \u0430\u0440\u0445\u0438\u0442\u0435\u043a\u0442\u0443\u0440\u0430"}
+{"id": "adverse_reaction-ruadrect-2159", "prediction": "true"}
+{"id": "sentiment_film3-kinopoisk-0005", "prediction": "Neutral"}
+{"id": "sentiment_film3-kinopoisk-0091", "prediction": "Good"}
+{"id": "oecd29-oecd-0112", "prediction": "\u0424\u0438\u0437\u0438\u043a\u0430 \u0438 \u0430\u0441\u0442\u0440\u043e\u043d\u043e\u043c\u0438\u044f"}
+{"id": "inappropriate-inappropriate-0151", "prediction": "false"}
+{"id": "emotion_choice-cedr-0126", "prediction": "\u0440\u0430\u0434\u043e\u0441\u0442\u044c"}
+{"id": "sentiment3-rureviews-0081", "prediction": "neutral"}
+{"id": "inappropriate-inappropriate-0450", "prediction": "false"}
+{"id": "toxicity-textdetox-0061", "prediction": "true"}
+{"id": "toxicity-textdetox-0084", "prediction": "false"}
+{"id": "toxicity-textdetox-0054", "prediction": "true"}
+{"id": "relevance_list-miracl-0047", "prediction": "3"}
+{"id": "toxicity-textdetox-0147", "prediction": "true"}
+{"id": "topics6-headline-0084", "prediction": "\u043f\u0440\u043e\u0438\u0441\u0448\u0435\u0441\u0442\u0432\u0438\u044f"}
+{"id": "task_type35-pollux_instructions-0036", "prediction": "\u0410\u043d\u0430\u043b\u0438\u0437 \u0434\u0430\u043d\u043d\u044b\u0445"}
+{"id": "sentiment_film3-kinopoisk-0038", "prediction": "Bad"}
+{"id": "task_type35-pollux_instructions-0015", "prediction": "\u041d\u0430\u043f\u0438\u0441\u0430\u0442\u044c \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u043e-\u0434\u0435\u043b\u043e\u0432\u043e\u0439 \u0442\u0435\u043a\u0441\u0442"}
+{"id": "topics6-headline-0017", "prediction": "\u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0430"}
+{"id": "intensity4-brighter_intensity-1105", "prediction": "2"}
+{"id": "topics6-headline-0119", "prediction": "\u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0430"}
+{"id": "task_type35-pollux_instructions-0004", "prediction": "\u0422\u0432\u043e\u0440\u0447\u0435\u0441\u043a\u0438\u0439 \u0431\u0440\u0435\u0439\u043d\u0448\u0442\u043e\u0440\u043c\u0438\u043d\u0433"}
+{"id": "emotion_choice-cedr-0031", "prediction": "\u0440\u0430\u0434\u043e\u0441\u0442\u044c"}
+{"id": "emotion_choice-cedr-0001", "prediction": "\u0433\u0440\u0443\u0441\u0442\u044c"}
+{"id": "sentiment_film3-kinopoisk-0114", "prediction": "Neutral"}
+{"id": "topics6-headline-0078", "prediction": "\u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0430"}
+{"id": "toxicity-textdetox-0154", "prediction": "true"}
+{"id": "sentiment_film3-kinopoisk-0034", "prediction": "Neutral"}
+{"id": "grnti28-grnti-0078", "prediction": "\u041c\u0430\u0448\u0438\u043d\u043e\u0441\u0442\u0440\u043e\u0435\u043d\u0438\u0435"}
+{"id": "intents60-massive_intent-0011", "prediction": "music_query"}
+{"id": "sentiment3-rureviews-0079", "prediction": "positive"}
+{"id": "domain18-massive_scenario-0050", "prediction": "cooking"}
+{"id": "relevance_list-miracl-0034", "prediction": "5"}
+{"id": "sentiment_film3-kinopoisk-0029", "prediction": "Bad"}
+{"id": "task_type35-pollux_instructions-0209", "prediction": "\u0421\u043e\u0441\u0442\u0430\u0432\u0438\u0442\u044c \u043f\u043b\u0430\u043d \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0439"}
+{"id": "grnti28-grnti-0072", "prediction": "\u0424\u0438\u0437\u0438\u043a\u0430"}
+{"id": "inappropriate-inappropriate-0004", "prediction": "false"}
+{"id": "relevance_list-miracl-0028", "prediction": "4"}
+{"id": "relevance_list-miracl-0103", "prediction": "5"}
+{"id": "toxicity-textdetox-0046", "prediction": "true"}
+{"id": "intensity4-brighter_intensity-1068", "prediction": "3"}
+{"id": "entity_sentiment-rusentne-2045", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "entity_sentiment-rusentne-2033", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "sentiment_film3-kinopoisk-0075", "prediction": "Good"}
+{"id": "sentiment_film3-kinopoisk-0086", "prediction": "Neutral"}
+{"id": "adverse_reaction-ruadrect-2073", "prediction": "true"}
+{"id": "grnti28-grnti-0041", "prediction": "\u041f\u043e\u043b\u0438\u0442\u0438\u043a\u0430 \u0438 \u043f\u043e\u043b\u0438\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "intents60-massive_intent-0048", "prediction": "iot_wemo_off"}
+{"id": "inappropriate-inappropriate-0032", "prediction": "true"}
+{"id": "toxicity-textdetox-0026", "prediction": "false"}
+{"id": "relevance_list-miracl-0004", "prediction": "5"}
+{"id": "intents60-massive_intent-0062", "prediction": "email_query"}
+{"id": "sentiment3-rureviews-0102", "prediction": "positive"}
+{"id": "entity_sentiment-rusentne-2008", "prediction": "\u041e\u0442\u0440\u0438\u0446\u0430\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "sentiment_film3-kinopoisk-0108", "prediction": "Bad"}
+{"id": "adverse_reaction-ruadrect-2126", "prediction": "false"}
+{"id": "entity_sentiment-rusentne-2028", "prediction": "\u041e\u0442\u0440\u0438\u0446\u0430\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "intensity4-brighter_intensity-1007", "prediction": "2"}
+{"id": "task_type35-pollux_instructions-0048", "prediction": "\u041d\u0430\u043f\u0438\u0441\u0430\u0442\u044c \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u043e-\u0434\u0435\u043b\u043e\u0432\u043e\u0439 \u0442\u0435\u043a\u0441\u0442"}
+{"id": "intents60-massive_intent-0069", "prediction": "lists_createoradd"}
+{"id": "sentiment_film3-kinopoisk-0018", "prediction": "Bad"}
+{"id": "sentiment_film3-kinopoisk-0084", "prediction": "Good"}
+{"id": "inappropriate-inappropriate-0199", "prediction": "false"}
+{"id": "entity_sentiment-rusentne-2156", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "sentiment3-rureviews-0077", "prediction": "neutral"}
+{"id": "inappropriate-inappropriate-0513", "prediction": "false"}
+{"id": "adverse_reaction-ruadrect-2164", "prediction": "false"}
+{"id": "toxicity-textdetox-0076", "prediction": "true"}
+{"id": "entity_sentiment-rusentne-2064", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "sentiment3-rureviews-0089", "prediction": "negative"}
+{"id": "sentiment3-rureviews-0101", "prediction": "neutral"}
+{"id": "oecd29-oecd-0060", "prediction": "\u041f\u0440\u0430\u0432\u043e"}
+{"id": "relevance_list-miracl-0009", "prediction": "5"}
+{"id": "grnti28-grnti-0086", "prediction": "\u0420\u0430\u0441\u0442\u0435\u043d\u0438\u0435\u0432\u043e\u0434\u0441\u0442\u0432\u043e"}
+{"id": "grnti28-grnti-0009", "prediction": "\u0413\u043e\u0440\u043d\u043e\u0435 \u0434\u0435\u043b\u043e"}
+{"id": "intents60-massive_intent-0067", "prediction": "qa_factoid"}
+{"id": "task_type35-pollux_instructions-0007", "prediction": "\u0418\u0418 \u043a\u0430\u043a \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436 (\u044d\u043a\u0441\u043f\u0435\u0440\u0442\u043d\u0430\u044f \u0441\u0438\u0442\u0443\u0430\u0446\u0438\u044f)"}
+{"id": "oecd29-oecd-0110", "prediction": "\u0416\u0438\u0432\u043e\u0442\u043d\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u043e \u0438 \u043c\u043e\u043b\u043e\u0447\u043d\u043e\u0435 \u0434\u0435\u043b\u043e"}
+{"id": "intensity4-brighter_intensity-1021", "prediction": "3"}
+{"id": "toxicity-textdetox-0019", "prediction": "true"}
+{"id": "domain18-massive_scenario-0020", "prediction": "transport"}
+{"id": "toxicity-textdetox-0079", "prediction": "false"}
+{"id": "adverse_reaction-ruadrect-2037", "prediction": "false"}
+{"id": "inappropriate-inappropriate-0335", "prediction": "true"}
+{"id": "domain18-massive_scenario-0059", "prediction": "general"}
+{"id": "task_type35-pollux_instructions-0026", "prediction": "\u041f\u0440\u043e\u0430\u043d\u0430\u043b\u0438\u0437\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u043a\u043e\u0434"}
+{"id": "sentiment_film3-kinopoisk-0035", "prediction": "Good"}
+{"id": "sentiment3-rureviews-0088", "prediction": "negative"}
+{"id": "emotion_choice-cedr-0041", "prediction": "\u0441\u0442\u0440\u0430\u0445"}
+{"id": "grnti28-grnti-0002", "prediction": "\u041f\u0441\u0438\u0445\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "topics6-headline-0094", "prediction": "\u0441\u043f\u043e\u0440\u0442"}
+{"id": "task_type35-pollux_instructions-0207", "prediction": "\u041f\u0435\u0440\u0435\u0444\u0440\u0430\u0437\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0442\u0435\u043a\u0441\u0442"}
+{"id": "intensity4-brighter_intensity-1072", "prediction": "0"}
+{"id": "intensity4-brighter_intensity-1009", "prediction": "3"}
+{"id": "toxicity-textdetox-0015", "prediction": "false"}
+{"id": "task_type35-pollux_instructions-0046", "prediction": "\u041d\u0430\u043f\u0438\u0441\u0430\u0442\u044c \u0438\u043d\u0441\u0442\u0440\u0443\u043a\u0446\u0438\u044e"}
+{"id": "grnti28-grnti-0079", "prediction": "\u0425\u0438\u043c\u0438\u044f"}
+{"id": "task_type35-pollux_instructions-0035", "prediction": "\u0410\u043d\u0430\u043b\u0438\u0437 \u0434\u0430\u043d\u043d\u044b\u0445"}
+{"id": "domain18-massive_scenario-0108", "prediction": "weather"}
+{"id": "entity_sentiment-rusentne-2122", "prediction": "\u041e\u0442\u0440\u0438\u0446\u0430\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "task_type35-pollux_instructions-0030", "prediction": "\u0421\u043e\u0441\u0442\u0430\u0432\u0438\u0442\u044c \u043f\u043b\u0430\u043d \u0442\u0435\u043a\u0441\u0442\u0430"}
+{"id": "intents60-massive_intent-0000", "prediction": "qa_currency"}
+{"id": "entity_sentiment-rusentne-2092", "prediction": "\u041f\u043e\u043b\u043e\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "task_type35-pollux_instructions-0028", "prediction": "\u0420\u0435\u0448\u0438\u0442\u044c \u0437\u0430\u0434\u0430\u0447\u0443 (STEM)"}
+{"id": "intensity4-brighter_intensity-1066", "prediction": "0"}
+{"id": "relevance_list-miracl-0017", "prediction": "3"}
+{"id": "toxicity-textdetox-0132", "prediction": "true"}
+{"id": "emotion_choice-cedr-0049", "prediction": "\u0443\u0434\u0438\u0432\u043b\u0435\u043d\u0438\u0435"}
+{"id": "sentiment3-rureviews-0052", "prediction": "positive"}
+{"id": "intents60-massive_intent-0044", "prediction": "lists_remove"}
+{"id": "entity_sentiment-rusentne-2074", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "intents60-massive_intent-0087", "prediction": "music_settings"}
+{"id": "domain18-massive_scenario-0124", "prediction": "iot"}
+{"id": "domain18-massive_scenario-0085", "prediction": "cooking"}
+{"id": "intents60-massive_intent-0020", "prediction": "recommendation_movies"}
+{"id": "emotion_choice-cedr-0142", "prediction": "\u0443\u0434\u0438\u0432\u043b\u0435\u043d\u0438\u0435"}
+{"id": "adverse_reaction-ruadrect-2010", "prediction": "true"}
+{"id": "domain18-massive_scenario-0017", "prediction": "play"}
+{"id": "entity_sentiment-rusentne-2147", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "inappropriate-inappropriate-0209", "prediction": "true"}
+{"id": "intensity4-brighter_intensity-1079", "prediction": "0"}
+{"id": "emotion_choice-cedr-0025", "prediction": "\u043d\u0435\u0442 \u044d\u043c\u043e\u0446\u0438\u0438"}
+{"id": "grnti28-grnti-0101", "prediction": "\u041f\u0438\u0449\u0435\u0432\u0430\u044f \u043f\u0440\u043e\u043c\u044b\u0448\u043b\u0435\u043d\u043d\u043e\u0441\u0442\u044c"}
+{"id": "toxicity-textdetox-0036", "prediction": "false"}
+{"id": "intensity4-brighter_intensity-1041", "prediction": "0"}
+{"id": "task_type35-pollux_instructions-0210", "prediction": "\u0423\u0433\u0430\u0434\u0430\u0442\u044c \u043e\u0431\u044a\u0435\u043a\u0442 \u043f\u043e \u043e\u043f\u0438\u0441\u0430\u043d\u0438\u044e"}
+{"id": "sentiment_film3-kinopoisk-0056", "prediction": "Neutral"}
+{"id": "sentiment3-rureviews-0047", "prediction": "neutral"}
+{"id": "entity_sentiment-rusentne-2100", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "topics6-headline-0049", "prediction": "\u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0430"}
+{"id": "topics6-headline-0120", "prediction": "\u0441\u043f\u043e\u0440\u0442"}
+{"id": "intents60-massive_intent-0029", "prediction": "email_sendemail"}
+{"id": "domain18-massive_scenario-0002", "prediction": "email"}
+{"id": "emotion_choice-cedr-0045", "prediction": "\u0443\u0434\u0438\u0432\u043b\u0435\u043d\u0438\u0435"}
+{"id": "topics6-headline-0109", "prediction": "\u044d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430"}
+{"id": "topics6-headline-0129", "prediction": "\u043d\u0430\u0443\u043a\u0430"}
+{"id": "intensity4-brighter_intensity-1073", "prediction": "0"}
+{"id": "sentiment_film3-kinopoisk-0102", "prediction": "Neutral"}
+{"id": "task_type35-pollux_instructions-0039", "prediction": "\u0414\u0430\u0442\u044c \u0441\u043e\u0432\u0435\u0442"}
+{"id": "toxicity-textdetox-0124", "prediction": "true"}
+{"id": "sentiment_film3-kinopoisk-0116", "prediction": "Bad"}
+{"id": "domain18-massive_scenario-0135", "prediction": "alarm"}
+{"id": "toxicity-textdetox-0037", "prediction": "false"}
+{"id": "sentiment_film3-kinopoisk-0113", "prediction": "Bad"}
+{"id": "relevance_list-miracl-0026", "prediction": "2"}
+{"id": "emotion_choice-cedr-0047", "prediction": "\u0443\u0434\u0438\u0432\u043b\u0435\u043d\u0438\u0435"}
+{"id": "domain18-massive_scenario-0038", "prediction": "play"}
+{"id": "intents60-massive_intent-0041", "prediction": "datetime_convert"}
+{"id": "adverse_reaction-ruadrect-2199", "prediction": "true"}
+{"id": "sentiment3-rureviews-0065", "prediction": "negative"}
+{"id": "inappropriate-inappropriate-0300", "prediction": "true"}
+{"id": "sentiment3-rureviews-0055", "prediction": "negative"}
+{"id": "task_type35-pollux_instructions-0008", "prediction": "\u0418\u0437\u043c\u0435\u043d\u0438\u0442\u044c \u043a\u043e\u0434"}
+{"id": "entity_sentiment-rusentne-2065", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "topics6-headline-0085", "prediction": "\u043d\u0430\u0443\u043a\u0430"}
+{"id": "topics6-headline-0114", "prediction": "\u043f\u0440\u043e\u0438\u0441\u0448\u0435\u0441\u0442\u0432\u0438\u044f"}
+{"id": "emotion_choice-cedr-0015", "prediction": "\u0437\u043b\u043e\u0441\u0442\u044c"}
+{"id": "sentiment_film3-kinopoisk-0025", "prediction": "Good"}
+{"id": "adverse_reaction-ruadrect-2217", "prediction": "true"}
+{"id": "toxicity-textdetox-0060", "prediction": "false"}
+{"id": "sentiment3-rureviews-0113", "prediction": "positive"}
+{"id": "inappropriate-inappropriate-0049", "prediction": "true"}
+{"id": "oecd29-oecd-0050", "prediction": "\u041c\u0435\u0445\u0430\u043d\u0438\u043a\u0430 \u0438 \u043c\u0430\u0448\u0438\u043d\u043e\u0441\u0442\u0440\u043e\u0435\u043d\u0438\u0435"}
+{"id": "task_type35-pollux_instructions-0032", "prediction": "\u0421\u0443\u043c\u043c\u0430\u0440\u0438\u0437\u0430\u0446\u0438\u044f"}
+{"id": "task_type35-pollux_instructions-0013", "prediction": "\u041d\u0430\u043f\u0438\u0441\u0430\u0442\u044c \u043a\u043e\u0434"}
+{"id": "emotion_choice-cedr-0102", "prediction": "\u0433\u0440\u0443\u0441\u0442\u044c"}
+{"id": "inappropriate-inappropriate-0468", "prediction": "false"}
+{"id": "toxicity-textdetox-0139", "prediction": "false"}
+{"id": "topics6-headline-0093", "prediction": "\u044d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430"}
+{"id": "domain18-massive_scenario-0001", "prediction": "qa"}
+{"id": "intents60-massive_intent-0007", "prediction": "play_radio"}
+{"id": "intensity4-brighter_intensity-1029", "prediction": "3"}
+{"id": "sentiment_film3-kinopoisk-0094", "prediction": "Neutral"}
+{"id": "oecd29-oecd-0046", "prediction": "\u041f\u0440\u0430\u0432\u043e"}
+{"id": "emotion_choice-cedr-0044", "prediction": "\u0443\u0434\u0438\u0432\u043b\u0435\u043d\u0438\u0435"}
+{"id": "adverse_reaction-ruadrect-2014", "prediction": "false"}
+{"id": "task_type35-pollux_instructions-0017", "prediction": "\u041d\u0430\u043f\u0438\u0441\u0430\u0442\u044c \u0445\u0443\u0434\u043e\u0436\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0439 \u0442\u0435\u043a\u0441\u0442"}
+{"id": "entity_sentiment-rusentne-2083", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "oecd29-oecd-0033", "prediction": "\u042d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430 \u0438 \u0431\u0438\u0437\u043d\u0435\u0441"}
+{"id": "task_type35-pollux_instructions-0206", "prediction": "\u041f\u0435\u0440\u0435\u0444\u0440\u0430\u0437\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0442\u0435\u043a\u0441\u0442"}
+{"id": "intensity4-brighter_intensity-1115", "prediction": "0"}
+{"id": "sentiment3-rureviews-0005", "prediction": "positive"}
+{"id": "oecd29-oecd-0023", "prediction": "\u041a\u043b\u0438\u043d\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u043c\u0435\u0434\u0438\u0446\u0438\u043d\u0430"}
+{"id": "adverse_reaction-ruadrect-2056", "prediction": "false"}
+{"id": "entity_sentiment-rusentne-2040", "prediction": "\u041f\u043e\u043b\u043e\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "sentiment3-rureviews-0000", "prediction": "neutral"}
+{"id": "inappropriate-inappropriate-0566", "prediction": "false"}
+{"id": "intensity4-brighter_intensity-1052", "prediction": "3"}
+{"id": "domain18-massive_scenario-0022", "prediction": "qa"}
+{"id": "intents60-massive_intent-0073", "prediction": "iot_coffee"}
+{"id": "task_type35-pollux_instructions-0041", "prediction": "\u0418\u0418 \u043a\u0430\u043a \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436 (\u0431\u044b\u0442\u043e\u0432\u0430\u044f \u0441\u0438\u0442\u0443\u0430\u0446\u0438\u044f)"}
+{"id": "task_type35-pollux_instructions-0200", "prediction": "\u0418\u0418 \u043a\u0430\u043a \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436 (\u0431\u044b\u0442\u043e\u0432\u0430\u044f \u0441\u0438\u0442\u0443\u0430\u0446\u0438\u044f)"}
+{"id": "relevance_list-miracl-0030", "prediction": "1"}
+{"id": "sentiment_film3-kinopoisk-0065", "prediction": "Bad"}
+{"id": "oecd29-oecd-0039", "prediction": "\u041d\u0430\u0443\u043a\u0438 \u043e \u0417\u0435\u043c\u043b\u0435 \u0438 \u0441\u043c\u0435\u0436\u043d\u044b\u0435 \u044d\u043a\u043e\u043b\u043e\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "domain18-massive_scenario-0033", "prediction": "qa"}
+{"id": "domain18-massive_scenario-0007", "prediction": "transport"}
+{"id": "inappropriate-inappropriate-0023", "prediction": "false"}
+{"id": "adverse_reaction-ruadrect-2171", "prediction": "true"}
+{"id": "emotion_choice-cedr-0103", "prediction": "\u0433\u0440\u0443\u0441\u0442\u044c"}
+{"id": "intensity4-brighter_intensity-1054", "prediction": "3"}
+{"id": "sentiment3-rureviews-0032", "prediction": "positive"}
+{"id": "topics6-headline-0051", "prediction": "\u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0430"}
+{"id": "task_type35-pollux_instructions-0019", "prediction": "\u041e\u0431\u044a\u044f\u0441\u043d\u0438\u0442\u044c \u043a\u043e\u043d\u0446\u0435\u043f\u0442"}
+{"id": "topics6-headline-0056", "prediction": "\u0441\u043f\u043e\u0440\u0442"}
+{"id": "task_type35-pollux_instructions-0020", "prediction": "\u041e\u0442\u0440\u0435\u0434\u0430\u043a\u0442\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0442\u0435\u043a\u0441\u0442"}
+{"id": "task_type35-pollux_instructions-0025", "prediction": "\u041f\u0440\u0438\u043a\u043b\u0430\u0434\u043d\u043e\u0439 \u0431\u0440\u0435\u0439\u043d\u0448\u0442\u043e\u0440\u043c\u0438\u043d\u0433"}
+{"id": "domain18-massive_scenario-0100", "prediction": "audio"}
+{"id": "sentiment_film3-kinopoisk-0078", "prediction": "Good"}
+{"id": "oecd29-oecd-0053", "prediction": "\u0418\u0441\u043a\u0443\u0441\u0441\u0442\u0432\u043e\u0432\u0435\u0434\u0435\u043d\u0438\u0435"}
+{"id": "task_type35-pollux_instructions-0005", "prediction": "\u0417\u0430\u0434\u0430\u0447\u0438 \u043f\u0440\u043e \u0441\u043b\u043e\u0432\u0430 (\u0420\u0435\u0434\u0430\u043a\u0442\u043e\u0440\u0441\u043a\u0438\u0439 \u0431\u0440\u0435\u0439\u043d\u0448\u0442\u043e\u0440\u043c)"}
+{"id": "domain18-massive_scenario-0014", "prediction": "general"}
+{"id": "topics6-headline-0068", "prediction": "\u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0430"}
+{"id": "sentiment_film3-kinopoisk-0039", "prediction": "Neutral"}
+{"id": "topics6-headline-0140", "prediction": "\u043d\u0430\u0443\u043a\u0430"}
+{"id": "intents60-massive_intent-0085", "prediction": "general_joke"}
+{"id": "sentiment_film3-kinopoisk-0081", "prediction": "Good"}
+{"id": "intensity4-brighter_intensity-1050", "prediction": "2"}
+{"id": "inappropriate-inappropriate-0326", "prediction": "false"}
+{"id": "grnti28-grnti-0027", "prediction": "\u0418\u0441\u043a\u0443\u0441\u0441\u0442\u0432\u043e. \u0418\u0441\u043a\u0443\u0441\u0441\u0442\u0432\u043e\u0432\u0435\u0434\u0435\u043d\u0438\u0435"}
+{"id": "intensity4-brighter_intensity-1045", "prediction": "0"}
+{"id": "emotion_choice-cedr-0127", "prediction": "\u0440\u0430\u0434\u043e\u0441\u0442\u044c"}
+{"id": "sentiment3-rureviews-0095", "prediction": "negative"}
+{"id": "oecd29-oecd-0090", "prediction": "\u0425\u0438\u043c\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u0438"}
+{"id": "grnti28-grnti-0073", "prediction": "\u041c\u0435\u0434\u0438\u0446\u0438\u043d\u0430 \u0438 \u0437\u0434\u0440\u0430\u0432\u043e\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u0438\u0435"}
+{"id": "oecd29-oecd-0010", "prediction": "\u0418\u0441\u0442\u043e\u0440\u0438\u044f \u0438 \u0430\u0440\u0445\u0435\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "adverse_reaction-ruadrect-2084", "prediction": "false"}
+{"id": "oecd29-oecd-0032", "prediction": "\u0421\u0435\u043b\u044c\u0441\u043a\u043e\u0435 \u0445\u043e\u0437\u044f\u0439\u0441\u0442\u0432\u043e, \u043b\u0435\u0441\u043d\u043e\u0435 \u0445\u043e\u0437\u044f\u0439\u0441\u0442\u0432\u043e, \u0440\u044b\u0431\u043d\u043e\u0435 \u0445\u043e\u0437\u044f\u0439\u0441\u0442\u0432\u043e"}
+{"id": "relevance_list-miracl-0102", "prediction": "5"}
+{"id": "toxicity-textdetox-0135", "prediction": "true"}
+{"id": "topics6-headline-0145", "prediction": "\u043d\u0430\u0443\u043a\u0430"}
+{"id": "task_type35-pollux_instructions-0003", "prediction": "\u0414\u0430\u0442\u044c \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438"}
+{"id": "intents60-massive_intent-0082", "prediction": "news_query"}
+{"id": "adverse_reaction-ruadrect-2173", "prediction": "true"}
+{"id": "topics6-headline-0086", "prediction": "\u0441\u043f\u043e\u0440\u0442"}
+{"id": "intensity4-brighter_intensity-1034", "prediction": "2"}
+{"id": "emotion_choice-cedr-0020", "prediction": "\u0441\u0442\u0440\u0430\u0445"}
+{"id": "task_type35-pollux_instructions-0040", "prediction": "\u0417\u0430\u0434\u0430\u0447\u0438 \u043f\u0440\u043e \u0441\u043b\u043e\u0432\u0430 (\u0420\u0435\u0434\u0430\u043a\u0442\u043e\u0440\u0441\u043a\u0438\u0439 \u0431\u0440\u0435\u0439\u043d\u0448\u0442\u043e\u0440\u043c)"}
+{"id": "adverse_reaction-ruadrect-2111", "prediction": "false"}
+{"id": "oecd29-oecd-0014", "prediction": "\u041d\u0430\u0443\u043a\u0438 \u043e \u0437\u0434\u043e\u0440\u043e\u0432\u044c\u0435"}
+{"id": "intensity4-brighter_intensity-1091", "prediction": "0"}
+{"id": "adverse_reaction-ruadrect-2231", "prediction": "false"}
+{"id": "task_type35-pollux_instructions-0204", "prediction": "\u041d\u0430\u043f\u0438\u0441\u0430\u0442\u044c \u043d\u0430\u0443\u0447\u043d\u044b\u0439 \u0442\u0435\u043a\u0441\u0442"}
+{"id": "intents60-massive_intent-0097", "prediction": "audio_volume_other"}
+{"id": "topics6-headline-0113", "prediction": "\u0441\u043f\u043e\u0440\u0442"}
+{"id": "domain18-massive_scenario-0006", "prediction": "calendar"}
+{"id": "adverse_reaction-ruadrect-2089", "prediction": "true"}
+{"id": "oecd29-oecd-0043", "prediction": "\u041a\u043b\u0438\u043d\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u043c\u0435\u0434\u0438\u0446\u0438\u043d\u0430"}
+{"id": "task_type35-pollux_instructions-0021", "prediction": "\u0414\u0430\u0442\u044c \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438"}
+{"id": "inappropriate-inappropriate-0079", "prediction": "false"}
+{"id": "intents60-massive_intent-0034", "prediction": "qa_maths"}
+{"id": "adverse_reaction-ruadrect-2091", "prediction": "true"}
+{"id": "topics6-headline-0046", "prediction": "\u043f\u0440\u043e\u0438\u0441\u0448\u0435\u0441\u0442\u0432\u0438\u044f"}
+{"id": "toxicity-textdetox-0120", "prediction": "false"}
+{"id": "emotion_choice-cedr-0116", "prediction": "\u043d\u0435\u0442 \u044d\u043c\u043e\u0446\u0438\u0438"}
+{"id": "task_type35-pollux_instructions-0016", "prediction": "\u041d\u0430\u043f\u0438\u0441\u0430\u0442\u044c \u0445\u0443\u0434\u043e\u0436\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0439 \u0442\u0435\u043a\u0441\u0442"}
+{"id": "oecd29-oecd-0073", "prediction": "\u0422\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u0438 \u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u043e\u0432"}
+{"id": "inappropriate-inappropriate-0294", "prediction": "false"}
+{"id": "entity_sentiment-rusentne-2107", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "sentiment3-rureviews-0022", "prediction": "negative"}
+{"id": "adverse_reaction-ruadrect-2174", "prediction": "false"}
+{"id": "intents60-massive_intent-0042", "prediction": "alarm_remove"}
+{"id": "sentiment3-rureviews-0111", "prediction": "neutral"}
+{"id": "domain18-massive_scenario-0034", "prediction": "iot"}
+{"id": "oecd29-oecd-0083", "prediction": "\u0425\u0438\u043c\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "toxicity-textdetox-0031", "prediction": "true"}
+{"id": "adverse_reaction-ruadrect-2039", "prediction": "true"}
+{"id": "sentiment_film3-kinopoisk-0061", "prediction": "Bad"}
+{"id": "domain18-massive_scenario-0084", "prediction": "recommendation"}
+{"id": "domain18-massive_scenario-0043", "prediction": "takeaway"}
+{"id": "oecd29-oecd-0020", "prediction": "\u0418\u0441\u043a\u0443\u0441\u0441\u0442\u0432\u043e\u0432\u0435\u0434\u0435\u043d\u0438\u0435"}
+{"id": "intents60-massive_intent-0093", "prediction": "recommendation_events"}
+{"id": "sentiment_film3-kinopoisk-0053", "prediction": "Good"}
+{"id": "relevance_list-miracl-0023", "prediction": "4"}
+{"id": "relevance_list-miracl-0014", "prediction": "5"}
+{"id": "sentiment_film3-kinopoisk-0079", "prediction": "Good"}
+{"id": "task_type35-pollux_instructions-0212", "prediction": "\u0414\u0430\u0442\u044c \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438"}
+{"id": "domain18-massive_scenario-0112", "prediction": "news"}
+{"id": "sentiment_film3-kinopoisk-0022", "prediction": "Bad"}
+{"id": "task_type35-pollux_instructions-0027", "prediction": "\u041f\u0440\u043e\u0432\u0435\u0440\u0438\u0442\u044c \u0444\u0430\u043a\u0442"}
+{"id": "topics6-headline-0048", "prediction": "\u044d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430"}
+{"id": "toxicity-textdetox-0059", "prediction": "false"}
+{"id": "grnti28-grnti-0046", "prediction": "\u0421\u0442\u0440\u043e\u0438\u0442\u0435\u043b\u044c\u0441\u0442\u0432\u043e. \u0410\u0440\u0445\u0438\u0442\u0435\u043a\u0442\u0443\u0440\u0430"}
+{"id": "entity_sentiment-rusentne-2063", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "oecd29-oecd-0107", "prediction": "\u0418\u0441\u0442\u043e\u0440\u0438\u044f \u0438 \u0430\u0440\u0445\u0435\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "relevance_list-miracl-0049", "prediction": "5"}
+{"id": "inappropriate-inappropriate-0282", "prediction": "true"}
+{"id": "oecd29-oecd-0103", "prediction": "\u0424\u0438\u043b\u043e\u0441\u043e\u0444\u0438\u044f, \u044d\u0442\u0438\u043a\u0430, \u0440\u0435\u043b\u0438\u0433\u0438\u043e\u0432\u0435\u0434\u0435\u043d\u0438\u0435"}
+{"id": "topics6-headline-0035", "prediction": "\u043f\u043e\u043b\u0438\u0442\u0438\u043a\u0430"}
+{"id": "adverse_reaction-ruadrect-2083", "prediction": "true"}
+{"id": "oecd29-oecd-0089", "prediction": "\u041c\u0435\u0445\u0430\u043d\u0438\u043a\u0430 \u0438 \u043c\u0430\u0448\u0438\u043d\u043e\u0441\u0442\u0440\u043e\u0435\u043d\u0438\u0435"}
+{"id": "relevance_list-miracl-0012", "prediction": "3"}
+{"id": "toxicity-textdetox-0129", "prediction": "true"}
+{"id": "adverse_reaction-ruadrect-2108", "prediction": "false"}
+{"id": "domain18-massive_scenario-0016", "prediction": "audio"}
+{"id": "topics6-headline-0004", "prediction": "\u044d\u043a\u043e\u043d\u043e\u043c\u0438\u043a\u0430"}
+{"id": "emotion_choice-cedr-0125", "prediction": "\u0440\u0430\u0434\u043e\u0441\u0442\u044c"}
+{"id": "task_type35-pollux_instructions-0049", "prediction": "\u041d\u0430\u043f\u0438\u0441\u0430\u0442\u044c \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u043e-\u0434\u0435\u043b\u043e\u0432\u043e\u0439 \u0442\u0435\u043a\u0441\u0442"}
+{"id": "oecd29-oecd-0015", "prediction": "\u0421\u041c\u0418 \u0438 \u043c\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043a\u043e\u043c\u043c\u0443\u043d\u0438\u043a\u0430\u0446\u0438\u0438"}
+{"id": "task_type35-pollux_instructions-0045", "prediction": "\u041b\u043e\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0437\u0430\u0434\u0430\u0447\u0438"}
+{"id": "intents60-massive_intent-0022", "prediction": "calendar_query"}
+{"id": "domain18-massive_scenario-0113", "prediction": "weather"}
+{"id": "oecd29-oecd-0031", "prediction": "\u0425\u0438\u043c\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "task_type35-pollux_instructions-0022", "prediction": "\u041f\u0435\u0440\u0435\u0432\u043e\u0434 \u043d\u0430 \u0440\u0443\u0441\u0441\u043a\u0438\u0439 \u0438\u043b\u0438 \u0430\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u0438\u0439"}
+{"id": "domain18-massive_scenario-0104", "prediction": "calendar"}
+{"id": "intensity4-brighter_intensity-1051", "prediction": "3"}
+{"id": "intensity4-brighter_intensity-1011", "prediction": "3"}
+{"id": "inappropriate-inappropriate-0445", "prediction": "false"}
+{"id": "entity_sentiment-rusentne-2017", "prediction": "\u041d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u0430\u044f"}
+{"id": "entity_sentiment-rusentne-2047", "prediction": "\u041e\u0442\u0440\u0438\u0446\u0430\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "sentiment_film3-kinopoisk-0062", "prediction": "Neutral"}
+{"id": "sentiment3-rureviews-0059", "prediction": "positive"}
+{"id": "adverse_reaction-ruadrect-2143", "prediction": "true"}
+{"id": "inappropriate-inappropriate-0575", "prediction": "false"}
+{"id": "sentiment_film3-kinopoisk-0048", "prediction": "Good"}
+{"id": "oecd29-oecd-0066", "prediction": "\u0421\u043e\u0446\u0438\u043e\u043b\u043e\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "emotion_choice-cedr-0040", "prediction": "\u0441\u0442\u0440\u0430\u0445"}
+{"id": "relevance_list-miracl-0107", "prediction": "2"}
+{"id": "emotion_choice-cedr-0005", "prediction": "\u0433\u0440\u0443\u0441\u0442\u044c"}
+{"id": "inappropriate-inappropriate-0392", "prediction": "false"}
+{"id": "domain18-massive_scenario-0046", "prediction": "takeaway"}
+{"id": "topics6-headline-0047", "prediction": "\u0441\u043f\u043e\u0440\u0442"}
+{"id": "inappropriate-inappropriate-0380", "prediction": "false"}
+{"id": "topics6-headline-0065", "prediction": "\u043f\u0440\u043e\u0438\u0441\u0448\u0435\u0441\u0442\u0432\u0438\u044f"}
+{"id": "emotion_choice-cedr-0034", "prediction": "\u0441\u0442\u0440\u0430\u0445"}
+{"id": "topics6-headline-0043", "prediction": "\u043a\u0443\u043b\u044c\u0442\u0443\u0440\u0430"}
+{"id": "intents60-massive_intent-0114", "prediction": "play_game"}
+{"id": "domain18-massive_scenario-0129", "prediction": "qa"}
+{"id": "toxicity-textdetox-0003", "prediction": "false"}
+{"id": "sentiment3-rureviews-0084", "prediction": "neutral"}
+{"id": "grnti28-grnti-0084", "prediction": "\u0418\u0441\u0442\u043e\u0440\u0438\u044f. \u0438\u0441\u0442\u043e\u0440\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "entity_sentiment-rusentne-2091", "prediction": "\u041f\u043e\u043b\u043e\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f"}
+{"id": "emotion_choice-cedr-0113", "prediction": "\u0437\u043b\u043e\u0441\u0442\u044c"}
+{"id": "oecd29-oecd-0065", "prediction": "\u041d\u0430\u0443\u043a\u0438 \u043e\u0431 \u043e\u0431\u0440\u0430\u0437\u043e\u0432\u0430\u043d\u0438\u0438"}
+{"id": "toxicity-textdetox-0103", "prediction": "false"}
+{"id": "domain18-massive_scenario-0106", "prediction": "music"}
+{"id": "intensity4-brighter_intensity-1004", "prediction": "3"}
+{"id": "grnti28-grnti-0066", "prediction": "\u0418\u0441\u043a\u0443\u0441\u0441\u0442\u0432\u043e. \u0418\u0441\u043a\u0443\u0441\u0441\u0442\u0432\u043e\u0432\u0435\u0434\u0435\u043d\u0438\u0435"}
+{"id": "toxicity-textdetox-0106", "prediction": "false"}
+{"id": "task_type35-pollux_instructions-0047", "prediction": "\u041d\u0430\u043f\u0438\u0441\u0430\u0442\u044c \u043a\u043e\u0434"}
+{"id": "grnti28-grnti-0080", "prediction": "\u041f\u0441\u0438\u0445\u043e\u043b\u043e\u0433\u0438\u044f"}
+{"id": "toxicity-textdetox-0127", "prediction": "false"}
+{"id": "toxicity-textdetox-0045", "prediction": "true"}
+{"id": "inappropriate-inappropriate-0451", "prediction": "false"}
+{"id": "oecd29-oecd-0068", "prediction": "\u042d\u043d\u0435\u0440\u0433\u0435\u0442\u0438\u043a\u0430 \u0438 \u0440\u0430\u0446\u0438\u043e\u043d\u0430\u043b\u044c\u043d\u043e\u0435 \u043f\u0440\u0438\u0440\u043e\u0434\u043e\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435"}
+{"id": "intensity4-brighter_intensity-1064", "prediction": "0"}
+{"id": "oecd29-oecd-0067", "prediction": "\u0412\u0435\u0442\u0435\u0440\u0438\u043d\u0430\u0440\u043d\u044b\u0435 \u043d\u0430\u0443\u043a\u0438"}
+{"id": "adverse_reaction-ruadrect-2061", "prediction": "false"}
+{"id": "inappropriate-inappropriate-0547", "prediction": "false"}
+{"id": "emotion_choice-cedr-0119", "prediction": "\u043d\u0435\u0442 \u044d\u043c\u043e\u0446\u0438\u0438"}
+{"id": "grnti28-grnti-0028", "prediction": "\u0421\u0435\u043b\u044c\u0441\u043a\u043e\u0435 \u0438 \u043b\u0435\u0441\u043d\u043e\u0435 \u0445\u043e\u0437\u044f\u0439\u0441\u0442\u0432\u043e"}
+{"id": "intents60-massive_intent-0077", "prediction": "iot_hue_lighton"}
+{"id": "sentiment3-rureviews-0049", "prediction": "negative"}
+{"id": "topics6-headline-0118", "prediction": "\u043d\u0430\u0443\u043a\u0430"}
+{"id": "intents60-massive_intent-0003", "prediction": "general_quirky"}
