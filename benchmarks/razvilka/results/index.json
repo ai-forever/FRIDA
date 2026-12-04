@@ -320,6 +320,188 @@
           "inference": "../measurements/t_decision_27b/inference.py"
         }
       }
+    },
+    {
+      "model": "ai-forever/FRIDA-Decisions (PyTorch BF16)",
+      "revision": "e8fc105679af2ab44e4c2e52b65d29db58166083",
+      "results": {
+        "default": {
+          "correct": 656,
+          "answered": 735,
+          "total": 735,
+          "predictions": "frida_v1_bf16/default.jsonl",
+          "inference": "../measurements/frida_v1_bf16/inference.py"
+        }
+      }
+    },
+    {
+      "model": "ai-forever/FRIDA-Decisions (vLLM BF16)",
+      "revision": "e8fc105679af2ab44e4c2e52b65d29db58166083",
+      "results": {
+        "default": {
+          "correct": 654,
+          "answered": 735,
+          "total": 735,
+          "predictions": "frida_v1_vllm/default.jsonl",
+          "inference": "../measurements/frida_v1_vllm/inference.py"
+        }
+      }
+    },
+    {
+      "model": "ai-forever/FRIDA-Decisions (ONNX INT8 CPU)",
+      "revision": "e8fc105679af2ab44e4c2e52b65d29db58166083",
+      "results": {
+        "default": {
+          "correct": 655,
+          "answered": 735,
+          "total": 735,
+          "predictions": "frida_v1_int8/default.jsonl",
+          "inference": "../measurements/frida_v1_int8/inference.py"
+        }
+      }
+    },
+    {
+      "model": "typesafe/jev-1.13-20260917",
+      "revision": "typesafe/jev-1.13-20260917",
+      "results": {
+        "default": {
+          "correct": 659,
+          "answered": 735,
+          "total": 735,
+          "predictions": "jev_1_13/default.jsonl",
+          "inference": "../measurements/jev_1_13/inference.py"
+        }
+      }
+    },
+    {
+      "model": "Qwen/Qwen3.5-35B-A3B (LLM classifier)",
+      "revision": "qwen/qwen3.5-35b-a3b",
+      "results": {
+        "default": {
+          "correct": 659,
+          "answered": 735,
+          "total": 735,
+          "predictions": "qwen_35b/default.jsonl",
+          "inference": "../measurements/qwen_35b/inference.py"
+        }
+      }
+    },
+    {
+      "model": "openai/gpt-oss-20b (LLM classifier)",
+      "revision": "openai/gpt-oss-20b",
+      "results": {
+        "default": {
+          "correct": 629,
+          "answered": 734,
+          "total": 735,
+          "predictions": "gpt_oss_20b/default.jsonl",
+          "inference": "../measurements/gpt_oss_20b/inference.py"
+        }
+      }
+    },
+    {
+      "model": "Lexical IDF baseline",
+      "revision": "6530f17985775985b1741a6219b25b0a58b66450",
+      "results": {
+        "default": {
+          "correct": 245,
+          "answered": 735,
+          "total": 735,
+          "predictions": "lexical_idf/default.jsonl",
+          "inference": "../measurements/lexical_idf/inference.py"
+        }
+      }
+    },
+    {
+      "model": "smolnikov/kivok-0.3b",
+      "revision": "5739091664dc79eaff3c76396d29279e6cd893d5",
+      "results": {
+        "default": {
+          "correct": 454,
+          "answered": 735,
+          "total": 735,
+          "predictions": "kivok/default.jsonl",
+          "inference": "../measurements/kivok/inference.py"
+        }
+      }
+    },
+    {
+      "model": "convaiinnovations/laya (multilingual)",
+      "revision": "55cf4c4ebb4ebe31b2550e8bdf3bd21b99753851",
+      "results": {
+        "default": {
+          "correct": 411,
+          "answered": 735,
+          "total": 735,
+          "predictions": "laya_multilingual/default.jsonl",
+          "inference": "../measurements/laya_multilingual/inference.py"
+        }
+      }
+    },
+    {
+      "model": "fastino/GLiNER2.5-multi-Decide (CPU)",
+      "revision": "6bc1d43d201b0691e733626389af8c57eea3ea68",
+      "results": {
+        "default": {
+          "correct": 423,
+          "answered": 735,
+          "total": 735,
+          "predictions": "gliner_cpu/default.jsonl",
+          "inference": "../measurements/gliner_cpu/inference.py"
+        }
+      }
+    },
+    {
+      "model": "smolnikov/migom-2b",
+      "revision": "ca57eefc5186c894b4f224804a13175f95446d08",
+      "results": {
+        "default": {
+          "correct": 627,
+          "answered": 735,
+          "total": 735,
+          "predictions": "migom_2b/default.jsonl",
+          "inference": "../measurements/migom_2b/inference.py"
+        }
+      }
+    },
+    {
+      "model": "Mapika/decider-2b",
+      "revision": "533964dae8be954c5b5e19fa4948e48408094c1e",
+      "results": {
+        "default": {
+          "correct": 612,
+          "answered": 735,
+          "total": 735,
+          "predictions": "decider_2b/default.jsonl",
+          "inference": "../measurements/decider_2b/inference.py"
+        }
+      }
+    },
+    {
+      "model": "com-kotobalabs/open-jev-deberta-v3-large",
+      "revision": "19bf9a64815add579fbf6c907bef584d9277a8e4",
+      "results": {
+        "default": {
+          "correct": 336,
+          "answered": 595,
+          "total": 735,
+          "predictions": "open_jev/default.jsonl",
+          "inference": "../measurements/open_jev/inference.py"
+        }
+      }
+    },
+    {
+      "model": "KaLM-Embedding/KaLM-Reranker-V1-Nano-R2",
+      "revision": "32b242bb7fd7ad6fd404154c09560d249ffe017f",
+      "results": {
+        "default": {
+          "correct": 393,
+          "answered": 735,
+          "total": 735,
+          "predictions": "kalm_nano/default.jsonl",
+          "inference": "../measurements/kalm_nano/inference.py"
+        }
+      }
     }
   ]
 }

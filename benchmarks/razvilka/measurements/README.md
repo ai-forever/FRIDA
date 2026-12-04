@@ -1,6 +1,22 @@
-# Measuring razvilka with vLLM
+# Measuring razvilka
 
 The [results directory](../results/README.md) contains decisions by item ID, the dataset revision and commands to recompute accuracy and coverage. Download the corresponding Parquet inputs with `hf download artemsnegirev/razvilka --repo-type dataset --revision a212bcbe9b123c4469bcbb6f8efa1f685458dfb6 --local-dir razvilka-data`. Use `data/short-test.parquet`, `data/long/test.parquet` or all `data/vision/*.parquet` shards from the downloaded directory.
+
+## Reproducing V1 Short text runs
+
+The same dataset download includes `data/test.jsonl`, the ordered input to the V1 scripts. From this directory, run `python MODEL/inference.py --data razvilka-data/data/test.jsonl --output predictions.jsonl` with the model directory linked in the results table. The output contains one decision per item. The lexical IDF baseline fits its word counts on the whole subset.
+
+The three FRIDA V1 backends use the same checkpoint and a 512-token state budget. PyTorch BF16 scores one request at a time on CUDA. The ONNX INT8 results were measured with ONNX Runtime 1.31.1 and six CPU threads. The vLLM BF16 script includes the pooling server command and sends eight independent requests concurrently with cold caches.
+
+Jev 1.13, Qwen3.5-35B-A3B and GPT-OSS-20B use `OPENROUTER_API_KEY`. For each model, 731 responses came from a cache keyed by the exact API request. Four texts changed during dataset publication and were sent again. The chat model identifiers are OpenRouter aliases. Prompt, reasoning settings and parsing are included in the adapters. A response without a recognized option is stored as `null`.
+
+The kivok and multilingual Laya adapters use `laya==0.3.20` on CUDA. The GLiNER adapter uses `gliner2==2.0.0` on CPU.
+
+The native CUDA peer runs use PyTorch 2.13.0 and Transformers 5.19.0. The Mapika and migom adapters use the prompt code from the pinned Mapika snapshot and read the letter logits at the last token. The KaLM adapter applies its English instruction suffixes and scores each candidate by the difference between the yes and no logits.
+
+The open-jev encoder accepts 595 of the 735 Short text requests. Its collator rejects 140 sequences over 512 tokens, which count as unanswered. The original V1 report assigned a uniform distribution to those requests and credited 24 after tie-breaking. The supplied predictions preserve all 595 model decisions.
+
+## FRIDA V2 and KnowLine
 
 For FRIDA image inference, start the pooling server with the corresponding model's alias and vLLM options from `inference.py`. Run `python frida_18b/image.py --data razvilka-data/data/vision/*.parquet --output frida-image.jsonl`, or use `frida_28b/image.py` for the larger checkpoint.
 
