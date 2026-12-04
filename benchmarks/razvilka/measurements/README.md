@@ -4,7 +4,7 @@ The [results directory](../results/README.md) contains decisions by item ID, the
 
 ## Reproducing V1 Short text runs
 
-The same dataset download includes `data/test.jsonl`, the ordered input to the V1 scripts. From this directory, run `python MODEL/inference.py --data razvilka-data/data/test.jsonl --output predictions.jsonl` with the model directory linked in the results table. The output contains one decision per item. The lexical IDF baseline fits its word counts on the whole subset.
+The same dataset download includes `data/test.jsonl`, the ordered input to the V1 scripts. From this directory, run `python MODEL/inference.py --data razvilka-data/data/test.jsonl --output predictions.jsonl` with the model directory listed in the [run index](../results/index.json). The output contains one decision per item. The lexical IDF baseline fits its word counts on the whole subset.
 
 The three FRIDA V1 backends use the same checkpoint and a 512-token state budget. PyTorch BF16 scores one request at a time on CUDA. The ONNX INT8 results were measured with ONNX Runtime 1.31.1 and six CPU threads. The vLLM BF16 script includes the pooling server command and sends eight independent requests concurrently with cold caches.
 
@@ -24,7 +24,9 @@ For KnowLine-31B-Gen2, use two H100 80 GB GPUs and the model's dependencies. Run
 
 ## T-Decision checkpoints
 
-Each checkpoint has a pinned BF16 entry point. The runner accepts a local JSONL file or Parquet shards from one subset. Vision shards must contain the original image bytes. A completed run saves the raw decision, predicted label, gold, input hashes and counts.
+For Short text, use vLLM 0.34.0 and pass `--short-text` to both commands below. Give the inference command the released `data/test.jsonl`. This selects the text-only server settings and sends one request at a time. The recorded Short text results reuse 731 identical requests from the archived run and replay the four revised texts on the same checkpoint.
+
+Each checkpoint has a pinned BF16 entry point. Short text outputs contain the item ID and predicted label. The Long text and Image runners accept a local JSONL file or Parquet shards from one subset and also save the raw answer and gold. Image shards must contain the original image bytes. Each completed run records input hashes and counts.
 
 | Model | Entry point |
 |---|---|

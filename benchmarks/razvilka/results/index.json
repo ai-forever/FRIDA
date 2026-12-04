@@ -24,6 +24,13 @@
           "total": 4030,
           "predictions": "frida_18b/image.jsonl",
           "inference": "../measurements/frida_18b/image.py"
+        },
+        "default": {
+          "correct": 665,
+          "answered": 735,
+          "total": 735,
+          "predictions": "frida_18b/default.jsonl",
+          "inference": "../measurements/frida_18b/inference.py"
         }
       }
     },
@@ -44,6 +51,13 @@
           "total": 4030,
           "predictions": "frida_28b/image.jsonl",
           "inference": "../measurements/frida_28b/image.py"
+        },
+        "default": {
+          "correct": 695,
+          "answered": 735,
+          "total": 735,
+          "predictions": "frida_28b/default.jsonl",
+          "inference": "../measurements/frida_28b/inference.py"
         }
       }
     },
@@ -57,6 +71,13 @@
           "total": 4603,
           "predictions": "clef/long_text.jsonl",
           "inference": "../measurements/clef/long.py"
+        },
+        "default": {
+          "correct": 659,
+          "answered": 735,
+          "total": 735,
+          "predictions": "clef/default.jsonl",
+          "inference": "../measurements/clef/inference.py"
         }
       }
     },
@@ -70,6 +91,13 @@
           "total": 4603,
           "predictions": "clef_flash/long_text.jsonl",
           "inference": "../measurements/clef_flash/long.py"
+        },
+        "default": {
+          "correct": 646,
+          "answered": 735,
+          "total": 735,
+          "predictions": "clef_flash/default.jsonl",
+          "inference": "../measurements/clef_flash/inference.py"
         }
       }
     },
@@ -238,6 +266,16 @@
           "total": 4030,
           "predictions": "t_decision_0_8b/image.jsonl",
           "inference": "../measurements/t_decision_0_8b/inference.py"
+        },
+        "default": {
+          "correct": 620,
+          "answered": 735,
+          "total": 735,
+          "predictions": "t_decision_0_8b/default.jsonl",
+          "inference": "../measurements/t_decision_0_8b/inference.py",
+          "inference_args": [
+            "--short-text"
+          ]
         }
       }
     },
@@ -258,6 +296,16 @@
           "total": 4030,
           "predictions": "t_decision_2b/image.jsonl",
           "inference": "../measurements/t_decision_2b/inference.py"
+        },
+        "default": {
+          "correct": 640,
+          "answered": 735,
+          "total": 735,
+          "predictions": "t_decision_2b/default.jsonl",
+          "inference": "../measurements/t_decision_2b/inference.py",
+          "inference_args": [
+            "--short-text"
+          ]
         }
       }
     },
@@ -278,6 +326,16 @@
           "total": 4030,
           "predictions": "t_decision_4b/image.jsonl",
           "inference": "../measurements/t_decision_4b/inference.py"
+        },
+        "default": {
+          "correct": 675,
+          "answered": 735,
+          "total": 735,
+          "predictions": "t_decision_4b/default.jsonl",
+          "inference": "../measurements/t_decision_4b/inference.py",
+          "inference_args": [
+            "--short-text"
+          ]
         }
       }
     },
@@ -298,6 +356,16 @@
           "total": 4030,
           "predictions": "t_decision_9b/image.jsonl",
           "inference": "../measurements/t_decision_9b/inference.py"
+        },
+        "default": {
+          "correct": 685,
+          "answered": 735,
+          "total": 735,
+          "predictions": "t_decision_9b/default.jsonl",
+          "inference": "../measurements/t_decision_9b/inference.py",
+          "inference_args": [
+            "--short-text"
+          ]
         }
       }
     },
@@ -318,6 +386,16 @@
           "total": 4030,
           "predictions": "t_decision_27b/image.jsonl",
           "inference": "../measurements/t_decision_27b/inference.py"
+        },
+        "default": {
+          "correct": 682,
+          "answered": 735,
+          "total": 735,
+          "predictions": "t_decision_27b/default.jsonl",
+          "inference": "../measurements/t_decision_27b/inference.py",
+          "inference_args": [
+            "--short-text"
+          ]
         }
       }
     },
