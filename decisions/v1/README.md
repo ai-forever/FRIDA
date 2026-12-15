@@ -8,13 +8,13 @@ The Python package `frida-decisions` scores structured questions about Russian a
 
 ```bash
 # PyTorch backend (GPU or CPU)
-pip install "frida-decisions[torch] @ git+https://github.com/ai-forever/FRIDA@v0.4.0"
+pip install "frida-decisions[torch] @ git+https://github.com/ai-forever/FRIDA@decisions-v0.5.0"
 # int8 ONNX backend for CPU, without torch
-pip install "frida-decisions[onnx] @ git+https://github.com/ai-forever/FRIDA@v0.4.0"
+pip install "frida-decisions[onnx] @ git+https://github.com/ai-forever/FRIDA@decisions-v0.5.0"
 # MLX backend for Apple Silicon, without torch
-pip install "frida-decisions[mlx] @ git+https://github.com/ai-forever/FRIDA@v0.4.0"
+pip install "frida-decisions[mlx] @ git+https://github.com/ai-forever/FRIDA@decisions-v0.5.0"
 # vLLM server (GPU, Linux)
-pip install "frida-decisions[vllm] @ git+https://github.com/ai-forever/FRIDA@v0.4.0"
+pip install "frida-decisions[vllm] @ git+https://github.com/ai-forever/FRIDA@decisions-v0.5.0"
 ```
 
 The core package needs only `numpy`, `tokenizers`, `safetensors` and `huggingface_hub`; each backend comes with its extra (`[torch]`, `[onnx]`, `[mlx]`, `[vllm]`). Python 3.10+. The weights are downloaded from the Hugging Face Hub on first use.
