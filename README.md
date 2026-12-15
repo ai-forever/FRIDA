@@ -1,6 +1,6 @@
 # FRIDA · Embeddings and structured decisions for Russian and English
 
-**Replace your LLM classifier with a 30 ms encoder.** FRIDA-Decisions answers choice, scale, yes/no and ranking questions about a text and returns calibrated probabilities instead of generated text: routing, guardrails, zero-shot classification, reranking for RAG, tool choice for agents. FRIDA-Embeddings encodes text and images for semantic search.
+**Replace your LLM classifier with a 30 ms encoder.** FRIDA-Decisions answers choice, scale, yes/no and ranking questions about a text and returns probabilities instead of generated text: routing, guardrails, zero-shot classification, reranking for RAG, tool choice for agents. FRIDA-Embeddings encodes text and images for semantic search.
 
 [![GitHub stars](https://img.shields.io/github/stars/ai-forever/FRIDA?style=social)](https://github.com/ai-forever/FRIDA/stargazers) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Demo](https://img.shields.io/badge/%F0%9F%A4%97%20Demo-Spaces-FFD21E)](https://huggingface.co/spaces/ai-forever/FRIDA-Decisions) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ai-forever/FRIDA/blob/main/decisions/v1/notebooks/quickstart.ipynb) [![Habr article](https://img.shields.io/badge/Habr-article%20(RU)-65A3BE?logo=habr&logoColor=white)](https://habr.com/ru/companies/sberbank/articles/1092056/)
 
