@@ -580,6 +580,46 @@
           "inference": "../measurements/kalm_nano/inference.py"
         }
       }
+    },
+    {
+      "model": "jinaai/jina-decision-v1",
+      "revision": "5c294bed9209531d5ee74b824728f0b6db0fe801",
+      "results": {
+        "default": {
+          "correct": 671,
+          "answered": 735,
+          "total": 735,
+          "predictions": "jina_decision_v1/default.jsonl",
+          "inference": "../measurements/text_decisions.py"
+        },
+        "long_text": {
+          "correct": 3146,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "jina_decision_v1/long_text.jsonl",
+          "inference": "../measurements/text_decisions.py"
+        }
+      }
+    },
+    {
+      "model": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "revision": "cb83b363e8cbef0b2345a5f656eee0c5fc820146",
+      "results": {
+        "default": {
+          "correct": 635,
+          "answered": 735,
+          "total": 735,
+          "predictions": "nemotron_35_decision_8b/default.jsonl",
+          "inference": "../measurements/text_decisions.py"
+        },
+        "long_text": {
+          "correct": 3152,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "nemotron_35_decision_8b/long_text.jsonl",
+          "inference": "../measurements/text_decisions.py"
+        }
+      }
     }
   ]
 }
