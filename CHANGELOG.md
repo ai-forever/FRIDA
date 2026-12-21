@@ -3,6 +3,9 @@
 ## Unreleased
 
 - Added [four-model vLLM measurement scripts](benchmarks/razvilka/measurements/) for accuracy and H100 latency on razvilka short.
+- GitHub now detects the MIT license: the base model notice moved from `LICENSE` to `NOTICE`.
+- Install commands, notebooks and model card links point to `decisions-v0.5.0` and the `decisions/v1/` layout instead of `v0.4.0`.
+- The root README opens with a quickstart, a razvilka accuracy chart, a model guide and a community section.
 
 ## 2026-11-28 · FRIDA V2
 
