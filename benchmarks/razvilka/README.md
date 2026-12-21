@@ -2,19 +2,37 @@
 
 The [razvilka dataset](https://huggingface.co/datasets/artemsnegirev/razvilka) covers 9,368 examples across 62 tasks in Short text, Long text and Image.
 
-Compare models on [Hugging Face](https://huggingface.co/datasets/artemsnegirev/razvilka#leaderboard). To check a published score, use the [saved predictions and scorer](results/). To run a model, use [evaluate.py](evaluate.py) from this directory with Python 3.11 or later.
+Start with the [Short text notebook](run_razvilka.ipynb), [check a published score](results/) or [add a model](models/). The three subsets are scored independently.
+
+| Subset | CLI value for `--subset` | Examples | Tasks |
+|---|---|---:|---:|
+| Short text | `default` | 735 | 15 |
+| Long text | `long_text` | 4,603 | 24 |
+| Image | `image` | 4,030 | 23 |
 
 ## Run a model
 
+Run these commands from `benchmarks/razvilka` with Python 3.11 or later. The lexical baseline only needs one file. Install the [Hugging Face CLI](https://huggingface.co/docs/huggingface_hub/guides/cli) for the download.
+
 ```bash
 python evaluate.py --list
-hf download artemsnegirev/razvilka --repo-type dataset --revision a212bcbe9b123c4469bcbb6f8efa1f685458dfb6 --local-dir razvilka-data
+hf download artemsnegirev/razvilka data/test.jsonl --repo-type dataset --revision a212bcbe9b123c4469bcbb6f8efa1f685458dfb6 --local-dir razvilka-data
 python evaluate.py --model lexical_idf
 ```
 
 Listing models and running the offline lexical baseline only require the standard library. Use the [environment and server instructions](measurements/) for the selected adapter. Run each backend in its own environment. Some checkpoints execute author-supplied Python code. Review that code before loading weights. Entries marked OpenRouter send requests to a paid external service using `OPENROUTER_API_KEY`.
 
+FRIDA-Decisions V1 INT8 uses the same Short text file on CPU. The V1 tokenizer calls `no_truncation()`, which requires a pre-1.0 release of `tokenizers`.
+
 ```bash
+python -m pip install tokenizers==0.23.3 "frida-decisions[onnx] @ git+https://github.com/ai-forever/FRIDA@decisions-v0.5.0"
+python evaluate.py --model frida_v1_int8
+```
+
+For the examples below, download the complete snapshot once. Choose one model and run it in its own environment.
+
+```bash
+hf download artemsnegirev/razvilka --repo-type dataset --revision a212bcbe9b123c4469bcbb6f8efa1f685458dfb6 --local-dir razvilka-data
 python evaluate.py --model jina --subset long_text
 python evaluate.py --model nemotron --subset default
 python evaluate.py --model pplx --subset image
@@ -30,7 +48,7 @@ The default output is `runs/<key>/<subset>.jsonl`. Use `--output` to pick a fres
 The notebook and the default `rz.load()` example below use Short text.
 
 * `razvilka_eval.py` — single-file scorer, standard library only (`datasets` only to load from the Hub). Accuracy overall, per type and per task; argmax ties go to the lexicographically smallest option key.
-* `run_razvilka.ipynb` [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ai-forever/FRIDA/blob/main/benchmarks/razvilka/run_razvilka.ipynb) — loads the data, runs FRIDA-Decisions, scores it next to a lexical baseline and chance, and shows an adapter template for any other model.
+* `run_razvilka.ipynb` [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ai-forever/FRIDA/blob/main/benchmarks/razvilka/run_razvilka.ipynb) — runs FRIDA-Decisions on a sample, compares saved Short text predictions with a lexical baseline and chance, and demonstrates a custom `Model`.
 
 ```python
 import razvilka_eval as rz
