@@ -2,6 +2,22 @@
 
 The [results directory](../results/README.md) contains decisions by item ID, the dataset revision and commands to recompute accuracy and coverage. Download the corresponding Parquet inputs with `hf download artemsnegirev/razvilka --repo-type dataset --revision a212bcbe9b123c4469bcbb6f8efa1f685458dfb6 --local-dir razvilka-data`. Use `data/short-test.parquet`, `data/long/test.parquet` or all `data/vision/*.parquet` shards from the downloaded directory.
 
+## Perplexity Decider v1.3
+
+The [pinned Perplexity runtime](https://huggingface.co/perplexity-ai/pplx-decider-v1.3/tree/1e8da83870a39a7213293b152d895c69ca8182e1) scores all three subsets. Review the checkpoint code before running. The measurement used a single H100 80 GB, Python 3.12 and the packages below. Run from this directory in a separate environment.
+
+```bash
+python -m pip install torch==2.14.0 torchvision==0.29.0 transformers==5.22.2 pyarrow==26.0.0 \
+    safetensors==0.8.0 pillow==13.0.0 huggingface-hub==2.5.0
+for subset in default long_text image; do
+    python pplx_decider_v13/inference.py --data razvilka-data/data --subset "$subset" --output "pplx-$subset.jsonl"
+done
+```
+
+The runner uses the reference path with Locate disabled, the model's default calibration and separate sequences for each question. It maps ranking to choice and takes the top candidate under the standard scorer. Images are decoded from the original Parquet bytes and scored one request at a time.
+
+`batches.json` records the text batch sizes in dataset order. The first six short requests originally shared a padded batch with two unrelated questions from a separate evaluation. The standalone script runs those six together. Batch shape can affect close BF16 decisions. The indexed predictions preserve the original run.
+
 ## NVIDIA Nemotron 3.5 Decision 8B and Jina Decision v1
 
 The runner downloads the pinned checkpoint, executes the model author's Python code and checks the SHA-256 of both text inputs. Review the [NVIDIA code](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16/tree/cb83b363e8cbef0b2345a5f656eee0c5fc820146) and [Jina code](https://huggingface.co/jinaai/jina-decision-v1/tree/5c294bed9209531d5ee74b824728f0b6db0fe801) before running.

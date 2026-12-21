@@ -620,6 +620,33 @@
           "inference": "../measurements/text_decisions.py"
         }
       }
+    },
+    {
+      "model": "perplexity-ai/pplx-decider-v1.3",
+      "revision": "1e8da83870a39a7213293b152d895c69ca8182e1",
+      "results": {
+        "default": {
+          "correct": 674,
+          "answered": 735,
+          "total": 735,
+          "predictions": "pplx_decider_v13/default.jsonl",
+          "inference": "../measurements/pplx_decider_v13/inference.py"
+        },
+        "long_text": {
+          "correct": 3405,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "pplx_decider_v13/long_text.jsonl",
+          "inference": "../measurements/pplx_decider_v13/inference.py"
+        },
+        "image": {
+          "correct": 3176,
+          "answered": 4030,
+          "total": 4030,
+          "predictions": "pplx_decider_v13/image.jsonl",
+          "inference": "../measurements/pplx_decider_v13/inference.py"
+        }
+      }
     }
   ]
 }
