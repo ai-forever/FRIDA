@@ -7,3 +7,5 @@ Install the V2 serving dependencies from the repository root with `python -m pip
 Set `VLLM_PLUGINS=frida_decisions_v2` for V2. See the [1.8B model card](https://huggingface.co/ai-forever/FRIDA-Decisions-V2-1.8B) or [28B-A2.5B model card](https://huggingface.co/ai-forever/FRIDA-Decisions-V2-28B-A2.5B) for the launch command and HTTP example.
 
 Both checkpoints also provide a standalone decision pipeline using Transformers 5.24.1. The checkpoint integration source is in [transformers/](transformers/).
+
+For CPU inference with 1.8B, see the [mixed INT8 ONNX quickstart](onnx/). The same directory includes a [BF16 checkpoint exporter](onnx/#export-your-own-package) for both model sizes and [Triton deployment instructions](onnx/TRITON.md).
