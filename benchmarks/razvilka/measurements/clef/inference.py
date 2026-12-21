@@ -4,10 +4,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from short_protocol import post_json, run_short
+from models import get_model_meta
 
 NAME = "clef"
-REPO = "Cloudflare/clef"
-REVISION = "171287b2571042abec9e7b99752aee58216b0ed0"
+META = get_model_meta("clef")
+REPO, REVISION = META.name, META.revision
 
 
 def server_options(_model):

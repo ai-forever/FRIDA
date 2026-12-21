@@ -1,5 +1,9 @@
 # Measuring razvilka
 
+Use the [shared CLI](../README.md#run-a-model) for new quality evaluations. The commands below document the original environments, server setup, timings and trace formats. The [model registry](../models/) contains the pinned adapters. The historical commands still accept their original input paths.
+
+The shared CLI uses already running servers for FRIDA V2, Clef, FRIDA V1 vLLM, T-Decision and StartLux. Use the served aliases `frida-18`, `frida-28`, `clef` and `clef-flash` for the first two families or pass `--served-name` for a different alias. Use the original managed Short text commands below to measure latency. For V1 vLLM, see the [server command](../models/frida_v1.py). The shared CLI selects the T-Decision text protocol automatically for `default`.
+
 The [results directory](../results/README.md) contains decisions by item ID, the dataset revision and commands to recompute accuracy and coverage. Download the corresponding Parquet inputs with `hf download artemsnegirev/razvilka --repo-type dataset --revision a212bcbe9b123c4469bcbb6f8efa1f685458dfb6 --local-dir razvilka-data`. Use `data/short-test.parquet`, `data/long/test.parquet` or all `data/vision/*.parquet` shards from the downloaded directory.
 
 ## Perplexity Decider v1.3
@@ -16,7 +20,7 @@ done
 
 The runner uses the reference path with Locate disabled, the model's default calibration and separate sequences for each question. It maps ranking to choice and takes the top candidate under the standard scorer. Images are decoded from the original Parquet bytes and scored one request at a time.
 
-`batches.json` records the text batch sizes in dataset order. The first six short requests originally shared a padded batch with two unrelated questions from a separate evaluation. The standalone script runs those six together. Batch shape can affect close BF16 decisions. The indexed predictions preserve the original run.
+[`pplx_batches.json`](../models/pplx_batches.json) records the text batch sizes in dataset order. The first six short requests originally shared a padded batch with two unrelated questions from a separate evaluation. The standalone script runs those six together. Batch shape can affect close BF16 decisions. The indexed predictions preserve the original run.
 
 ## NVIDIA Nemotron 3.5 Decision 8B and Jina Decision v1
 
@@ -47,7 +51,7 @@ In a second complete Jina run, the checkpoint's single-request decoder and the b
 
 The same dataset download includes `data/test.jsonl`, the ordered input to the V1 scripts. From this directory, run `python MODEL/inference.py --data razvilka-data/data/test.jsonl --output predictions.jsonl` with the model directory listed in the [run index](../results/index.json). The output contains one decision per item. The lexical IDF baseline fits its word counts on the whole subset.
 
-The three FRIDA V1 backends use the same checkpoint and a 512-token state budget. PyTorch BF16 scores one request at a time on CUDA. The ONNX INT8 results were measured with ONNX Runtime 1.31.1 and six CPU threads. The vLLM BF16 script includes the pooling server command and sends eight independent requests concurrently with cold caches.
+The three FRIDA V1 backends use the same checkpoint and a 512-token state budget. PyTorch BF16 scores one request at a time on CUDA. The ONNX INT8 results were measured with ONNX Runtime 1.31.1 and six CPU threads. The [vLLM BF16 adapter](../models/frida_v1.py) includes the pooling server command and sends eight independent requests concurrently with cold caches.
 
 Jev 1.13, Qwen3.5-35B-A3B and GPT-OSS-20B use `OPENROUTER_API_KEY`. For each model, 731 responses came from a cache keyed by the exact API request. Four texts changed during dataset publication and were sent again. The chat model identifiers are OpenRouter aliases. Prompt, reasoning settings and parsing are included in the adapters. A response without a recognized option is stored as `null`.
 
@@ -109,7 +113,7 @@ Run the four released checkpoints sequentially on one Linux H100 80 GB. Each arm
 
 ## Run
 
-Each checkpoint has its own runnable inference script. Open a model's script to inspect its checkpoint revision, vLLM options, HTTP request and answer parsing.
+Each checkpoint has its own runnable timing script. It reads the pinned revision from the [registry](../models/http.py). Open the script for its vLLM options, HTTP request and answer parsing.
 
 | Model | Inference script |
 | --- | --- |

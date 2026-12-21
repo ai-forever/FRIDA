@@ -15,6 +15,7 @@ from statistics import median, quantiles
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import razvilka_eval as rz
+from models import BatchModel, Request
 
 DATASET = "artemsnegirev/razvilka"
 REVISION = "a31c9404615592085e81f971c65896ab91afd179"
@@ -74,24 +75,34 @@ def wait_ready(conn, server):
 
 
 def measure(rows, conn, alias, predict, sink):
-    def post(request):
+    def timed(item):
+        nonlocal ms
+        request = item["request"]
         start = time.perf_counter_ns()
         answers = predict(conn, alias, request)
-        return answers, (time.perf_counter_ns() - start) / 1e6
+        ms = (time.perf_counter_ns() - start) / 1e6
+        qid, = request["questions"]
+        return answers[qid]
 
-    for _, request in rows[:8]:
-        post(request)
+    ms = 0.0
+    model = BatchModel.single(timed)
+
+    def post(item, request):
+        row = Request(id=item["id"], type=item["type"], request=request)
+        answer, = model.predict([row])
+        return answer
+
+    for item, request in rows[:8]:
+        post(item, request)
     warmed = set()
     for item, request in rows:
         _, question = rz.question(item)
         bucket = (item["type"], len(compact(request)).bit_length(), len(question.get("criteria", [])).bit_length())
         if bucket not in warmed:
-            post(request)
+            post(item, request)
             warmed.add(bucket)
     for item, request in rows:
-        qid, = request["questions"]
-        answers, ms = post(request)
-        answer = answers[qid]
+        answer = post(item, request)
         predicted = rz.decide(item, answer)
         if predicted is None:
             raise ValueError(f"Invalid decision for {item['id']}")
