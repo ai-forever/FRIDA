@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Expanded [razvilka](benchmarks/razvilka/) to 9,368 examples across 62 tasks with separate Short text, Long text and Image evaluations. Added [per-item predictions](benchmarks/razvilka/results/) for Perplexity Decider v1.3, NVIDIA Nemotron 3.5 Decision 8B and Jina Decision v1.
+- Added a shared [Model interface](benchmarks/razvilka/models/) and [evaluation CLI](benchmarks/razvilka/#run-a-model). The [Short text notebook](benchmarks/razvilka/run_razvilka.ipynb) shows how to run a registered model and test a custom adapter.
 - Added [four-model vLLM measurement scripts](benchmarks/razvilka/measurements/) for accuracy and H100 latency on razvilka short.
 
 ## 2026-11-28 · FRIDA V2
