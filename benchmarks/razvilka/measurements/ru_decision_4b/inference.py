@@ -1,58 +1,82 @@
 """Evaluate the pinned Russian 4B LoRA on a local short or long subset."""
+
 import argparse
 import hashlib
 import json
-from pathlib import Path
 import sys
+from pathlib import Path
 
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from decision_rows import examples, rz
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from evaluate import examples, rz
+from models import get_model, get_model_meta
+from models.ru_decision import BASE, prepare
 
-BASE="851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
-ADAPTER="438a5f7a3161c919a9ee7db11747257af052fb85"
+ADAPTER = get_model_meta("ru_decision_4b").revision
 
 
 def main():
-    cli=argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--data",nargs="+",type=Path,required=True)
-    cli.add_argument("--subset",choices=["short","long"],required=True)
-    cli.add_argument("--output-dir",type=Path,required=True,help="New run directory")
-    args=cli.parse_args()
-    from huggingface_hub import snapshot_download
-    from engine import main as infer
-    base=snapshot_download("Qwen/Qwen3.5-4B",revision=BASE)
-    lora=snapshot_download("6E6E/ru-decision-4b",revision=ADAPTER,
-                           allow_patterns=["adapter_config.json","adapter_model.safetensors","decide.py"])
-    args.output_dir.mkdir(parents=True,exist_ok=False)
-    manifest=args.output_dir/"requests.jsonl"
-    ids=set()
-    with manifest.open("x",encoding="utf-8") as output:
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--data", nargs="+", type=Path, required=True)
+    cli.add_argument("--subset", choices=["short", "long"], required=True)
+    cli.add_argument("--output-dir", type=Path, required=True, help="New run directory")
+    args = cli.parse_args()
+    args.output_dir.mkdir(parents=True, exist_ok=False)
+    manifest = args.output_dir / "requests.jsonl"
+    ids = set()
+    with manifest.open("x", encoding="utf-8") as output:
         for r in examples(args.data):
             if r.get("images") or r["id"] in ids:
                 raise ValueError(f"{r['id']}: image input or duplicate ID")
             ids.add(r["id"])
-            _,q=rz.question(r)
-            if r["type"]=="noul":
-                labels,desc,gold=["yes","no"],["Да","Нет"],"yes" if r["gold"] else "no"
-            else:
-                labels,gold=rz.options(r),rz.gold_key(r)
-                criteria=q["criteria"]
-                desc=[criteria[k] for k in labels] if isinstance(criteria,dict) else list(criteria)
-            output.write(json.dumps(dict(profile=args.subset,id=r["id"],labels=labels,descriptions=desc,gold=gold,
-                                        instructions=q["instructions"],state=r["request"]["state"]),ensure_ascii=False)+"\n")
-    infer(str(manifest),base,lora,str(args.output_dir))
-    with (args.output_dir/"predictions.jsonl").open(encoding="utf-8") as f:
-        records={r["id"]:r for line in f if (r:=json.loads(line))}
-    assert records.keys()==ids
-    summary=dict(model="6E6E/ru-decision-4b",revision=ADAPTER,base_revision=BASE,total=len(ids),
-                 answered=sum(r["pred"] is not None for r in records.values()),
-                 correct=sum(r["pred"]==r["gold"] for r in records.values()))
-    summary["inputs"]=[]
+            row = prepare(r)
+            gold = ("yes" if r["gold"] else "no") if r["type"] == "noul" else rz.gold_key(r)
+            output.write(
+                json.dumps(
+                    dict(
+                        profile=args.subset,
+                        id=row["id"],
+                        labels=row["labels"],
+                        descriptions=row["descriptions"],
+                        gold=gold,
+                        instructions=row["instructions"],
+                        state=row["state"],
+                    ),
+                    ensure_ascii=False,
+                )
+                + "\n"
+            )
+    with get_model("ru_decision_4b", subset="default" if args.subset == "short" else "long_text") as model:
+        (args.output_dir / "runtime.json").write_text(
+            json.dumps(
+                dict(
+                    manifest=hashlib.sha256(manifest.read_bytes()).hexdigest(),
+                    base=Path(model.base).name,
+                    adapter=Path(model.adapter).name,
+                )
+            )
+        )
+        with manifest.open() as stream, (args.output_dir / "predictions.jsonl").open("x") as sink:
+            for record in model.records(map(json.loads, stream)):
+                print(json.dumps(record), file=sink)
+    with (args.output_dir / "predictions.jsonl").open(encoding="utf-8") as f:
+        records = {r["id"]: r for line in f if (r := json.loads(line))}
+    assert records.keys() == ids
+    summary = dict(
+        model="6E6E/ru-decision-4b",
+        revision=ADAPTER,
+        base_revision=BASE,
+        total=len(ids),
+        answered=sum(r["pred"] is not None for r in records.values()),
+        correct=sum(r["pred"] == r["gold"] for r in records.values()),
+    )
+    summary["inputs"] = []
     for path in args.data:
         with path.open("rb") as stream:
-            summary["inputs"].append(dict(file=path.name,sha256=hashlib.file_digest(stream,"sha256").hexdigest()))
-    (args.output_dir/"summary.json").write_text(json.dumps(summary,indent=2),encoding="utf-8")
+            summary["inputs"].append(
+                dict(file=path.name, sha256=hashlib.file_digest(stream, "sha256").hexdigest())
+            )
+    (args.output_dir / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
 
 
-if __name__=="__main__":
+if __name__ == "__main__":
     main()

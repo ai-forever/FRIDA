@@ -1,6 +1,9 @@
-"""Evaluate long on the same pinned checkpoint as this directory's short entry."""
-from inference import NAME, REPO, REVISION
-from local_long import main
+"""Compatibility entry point for Cloudflare/clef."""
+import sys
+from pathlib import Path
 
-if __name__=="__main__":
-    main(REPO, REVISION, NAME, frida=False)
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from compat import main
+
+if __name__ == "__main__":
+    main("clef", "long_text")

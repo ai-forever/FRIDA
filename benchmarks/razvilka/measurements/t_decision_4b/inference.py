@@ -1,9 +1,9 @@
-"""Evaluate the BF16 release of T-Decision-1-4B."""
-from pathlib import Path
+"""Compatibility entry point for t-tech/T-Decision-1-4B."""
 import sys
+from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from t_decision import main
+from compat import main
 
 if __name__ == "__main__":
-    main("t-tech/T-Decision-1-4B", "c3312e62e5b1d0a1b6cf06bee56eb5cbacd4ca6a")
+    main("t_decision_4b")

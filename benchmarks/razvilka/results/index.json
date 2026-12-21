@@ -580,6 +580,73 @@
           "inference": "../measurements/kalm_nano/inference.py"
         }
       }
+    },
+    {
+      "model": "jinaai/jina-decision-v1",
+      "revision": "5c294bed9209531d5ee74b824728f0b6db0fe801",
+      "results": {
+        "default": {
+          "correct": 671,
+          "answered": 735,
+          "total": 735,
+          "predictions": "jina_decision_v1/default.jsonl",
+          "inference": "../measurements/text_decisions.py"
+        },
+        "long_text": {
+          "correct": 3146,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "jina_decision_v1/long_text.jsonl",
+          "inference": "../measurements/text_decisions.py"
+        }
+      }
+    },
+    {
+      "model": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "revision": "cb83b363e8cbef0b2345a5f656eee0c5fc820146",
+      "results": {
+        "default": {
+          "correct": 635,
+          "answered": 735,
+          "total": 735,
+          "predictions": "nemotron_35_decision_8b/default.jsonl",
+          "inference": "../measurements/text_decisions.py"
+        },
+        "long_text": {
+          "correct": 3152,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "nemotron_35_decision_8b/long_text.jsonl",
+          "inference": "../measurements/text_decisions.py"
+        }
+      }
+    },
+    {
+      "model": "perplexity-ai/pplx-decider-v1.3",
+      "revision": "1e8da83870a39a7213293b152d895c69ca8182e1",
+      "results": {
+        "default": {
+          "correct": 674,
+          "answered": 735,
+          "total": 735,
+          "predictions": "pplx_decider_v13/default.jsonl",
+          "inference": "../measurements/pplx_decider_v13/inference.py"
+        },
+        "long_text": {
+          "correct": 3405,
+          "answered": 4603,
+          "total": 4603,
+          "predictions": "pplx_decider_v13/long_text.jsonl",
+          "inference": "../measurements/pplx_decider_v13/inference.py"
+        },
+        "image": {
+          "correct": 3176,
+          "answered": 4030,
+          "total": 4030,
+          "predictions": "pplx_decider_v13/image.jsonl",
+          "inference": "../measurements/pplx_decider_v13/inference.py"
+        }
+      }
     }
   ]
 }

@@ -4,10 +4,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from short_protocol import post_json, run_short
+from models import get_model_meta
 
 NAME = "frida-28"
-REPO = "ai-forever/FRIDA-Decisions-V2-28B-A2.5B"
-REVISION = "877bbc0d3d4250ffcd848b997de628fd3e8fa6b1"
+META = get_model_meta("frida_28b")
+REPO, REVISION = META.name, META.revision
 
 SERVING_ENV = {
     "VLLM_PLUGINS": "frida_decisions_v2",

@@ -1,12 +1,57 @@
 # Measuring razvilka
 
+Use the [shared CLI](../README.md#run-a-model) for new quality evaluations. The commands below document the original environments, server setup, timings and trace formats. The [model registry](../models/) contains the pinned adapters. The historical commands still accept their original input paths.
+
+The shared CLI uses already running servers for FRIDA V2, Clef, FRIDA V1 vLLM, T-Decision and StartLux. Use the served aliases `frida-18`, `frida-28`, `clef` and `clef-flash` for the first two families or pass `--served-name` for a different alias. Use the original managed Short text commands below to measure latency. For V1 vLLM, see the [server command](../models/frida_v1.py). The shared CLI selects the T-Decision text protocol automatically for `default`.
+
 The [results directory](../results/README.md) contains decisions by item ID, the dataset revision and commands to recompute accuracy and coverage. Download the corresponding Parquet inputs with `hf download artemsnegirev/razvilka --repo-type dataset --revision a212bcbe9b123c4469bcbb6f8efa1f685458dfb6 --local-dir razvilka-data`. Use `data/short-test.parquet`, `data/long/test.parquet` or all `data/vision/*.parquet` shards from the downloaded directory.
+
+## Perplexity Decider v1.3
+
+The [pinned Perplexity runtime](https://huggingface.co/perplexity-ai/pplx-decider-v1.3/tree/1e8da83870a39a7213293b152d895c69ca8182e1) scores all three subsets. Review the checkpoint code before running. The measurement used a single H100 80 GB, Python 3.12 and the packages below. Run from this directory in a separate environment.
+
+```bash
+python -m pip install torch==2.14.0 torchvision==0.29.0 transformers==5.22.2 pyarrow==26.0.0 \
+    safetensors==0.8.0 pillow==13.0.0 huggingface-hub==2.5.0
+for subset in default long_text image; do
+    python pplx_decider_v13/inference.py --data razvilka-data/data --subset "$subset" --output "pplx-$subset.jsonl"
+done
+```
+
+The runner uses the reference path with Locate disabled, the model's default calibration and separate sequences for each question. It maps ranking to choice and takes the top candidate under the standard scorer. Images are decoded from the original Parquet bytes and scored one request at a time.
+
+[`pplx_batches.json`](../models/pplx_batches.json) records the text batch sizes in dataset order. The first six short requests originally shared a padded batch with two unrelated questions from a separate evaluation. The standalone script runs those six together. Batch shape can affect close BF16 decisions. The indexed predictions preserve the original run.
+
+## NVIDIA Nemotron 3.5 Decision 8B and Jina Decision v1
+
+The runner downloads the pinned checkpoint, executes the model author's Python code and checks the SHA-256 of both text inputs. Review the [NVIDIA code](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16/tree/cb83b363e8cbef0b2345a5f656eee0c5fc820146) and [Jina code](https://huggingface.co/jinaai/jina-decision-v1/tree/5c294bed9209531d5ee74b824728f0b6db0fe801) before running.
+
+The measured Linux environment used Python 3.12 and CUDA 13.0. vLLM 0.34.0 declares a Transformers upper bound below 5.23, while these checkpoints require 5.23 or later. To reproduce this specific combination, install Transformers 5.24.1 in a separate directory and put it first on the import path for each run. This combination falls outside the dependency range declared by vLLM.
+
+```bash
+python3.12 -m venv .venv-decisions
+source .venv-decisions/bin/activate
+python -m pip install vllm==0.34.0 torch==2.14.0 transformers==5.22.2 pyarrow==26.0.0 \
+    accelerate==1.16.0 huggingface-hub==2.5.0 tokenizers==0.23.3 safetensors==0.8.0
+python -m pip install --no-deps --target "$VIRTUAL_ENV/decision-deps" transformers==5.24.1
+export PYTHONPATH="$VIRTUAL_ENV/decision-deps"
+python text_decisions.py --model nemotron --data razvilka-data/data --output nemotron-run
+python text_decisions.py --model jina --data razvilka-data/data --output jina-run
+```
+
+Each run uses one H100 80 GB with BF16 weights, PyTorch 2.14.0, Transformers 5.24.1 and PyArrow 26.0.0. Nemotron uses the checkpoint's Transformers implementation with SDPA and an independent read per question. Jina uses the checkpoint's vLLM adapter on vLLM 0.34.0 with batches of up to 32 requests. Both use the released temperatures. Ranking requests become single-choice questions with the original options in order. The scorer picks the most probable level for score questions. Both runs cover text only.
+
+Run Jina in a fresh Python process on Linux with the default fork-based vLLM 0.34.0 worker. Initializing CUDA before creating the engine can switch the worker to spawn and lose the custom architecture registration.
+
+The files `default.jsonl` and `long_text.jsonl` contain the predicted labels. The corresponding `*.answers.jsonl` files retain the model answers for local checks. Use a fresh output directory for each run. BF16 rounding and batch composition can affect close decisions. To reproduce the recorded counts exactly, rescore the published predictions.
+
+In a second complete Jina run, the checkpoint's single-request decoder and the batched reader agreed on all 5,338 answers when given the same model outputs. Compared with the indexed run, all 735 Short text decisions matched and 10 of 4,603 Long text decisions changed. The repeat scored 3,149/4,603 on Long text. The index retains the first run (3,146/4,603).
 
 ## Reproducing V1 Short text runs
 
 The same dataset download includes `data/test.jsonl`, the ordered input to the V1 scripts. From this directory, run `python MODEL/inference.py --data razvilka-data/data/test.jsonl --output predictions.jsonl` with the model directory listed in the [run index](../results/index.json). The output contains one decision per item. The lexical IDF baseline fits its word counts on the whole subset.
 
-The three FRIDA V1 backends use the same checkpoint and a 512-token state budget. PyTorch BF16 scores one request at a time on CUDA. The ONNX INT8 results were measured with ONNX Runtime 1.31.1 and six CPU threads. The vLLM BF16 script includes the pooling server command and sends eight independent requests concurrently with cold caches.
+The three FRIDA V1 backends use the same checkpoint and a 512-token state budget. PyTorch BF16 scores one request at a time on CUDA. The ONNX INT8 results were measured with ONNX Runtime 1.31.1 and six CPU threads. The [vLLM BF16 adapter](../models/frida_v1.py) includes the pooling server command and sends eight independent requests concurrently with cold caches.
 
 Jev 1.13, Qwen3.5-35B-A3B and GPT-OSS-20B use `OPENROUTER_API_KEY`. For each model, 731 responses came from a cache keyed by the exact API request. Four texts changed during dataset publication and were sent again. The chat model identifiers are OpenRouter aliases. Prompt, reasoning settings and parsing are included in the adapters. A response without a recognized option is stored as `null`.
 
@@ -68,7 +113,7 @@ Run the four released checkpoints sequentially on one Linux H100 80 GB. Each arm
 
 ## Run
 
-Each checkpoint has its own runnable inference script. Open a model's script to inspect its checkpoint revision, vLLM options, HTTP request and answer parsing.
+Each checkpoint has its own runnable timing script. It reads the pinned revision from the [registry](../models/http.py). Open the script for its vLLM options, HTTP request and answer parsing.
 
 | Model | Inference script |
 | --- | --- |
